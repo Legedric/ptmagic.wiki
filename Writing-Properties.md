@@ -7,7 +7,7 @@ In general you have two options to specify settings for Profit Trailer to get us
 By using a preset file, you are able to load a complete file (for example PAIRS.PROPERTIES) and apply them to your Profit Trailer settings.  
 The file has to be located in the folder "_presets/SETTINGNAME/" to be found by PTMagic.
 
-`"PairsProperties": {  `
-`"File": "PAIRS.PROPERTIES"  `
+`"PairsProperties": {`  
+`"File": "PAIRS.PROPERTIES"`  
 `},`
 
