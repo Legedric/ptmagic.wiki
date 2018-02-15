@@ -1,7 +1,7 @@
 Profit Trailer Magic is a **powerful and free addon** for the cryptocurrency trading bot Profit Trailer.
 
 # Quick Start (Windows)
-1. Download "Windows Server Hosting (.exe)" from:
+1. Download "Windows Server Hosting (.exe)" here:
 
    https://www.microsoft.com/net/download/windows
 2. Start the setup and follow the instructions
