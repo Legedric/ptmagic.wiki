@@ -1,9 +1,11 @@
 Profit Trailer Magic is a **powerful and free addon** for the cryptocurrency trading bot Profit Trailer.
 
 # Quick Start (Windows)
-1. Download "Windows Server Hosting (.exe)" from: https://www.microsoft.com/net/download/windows
+1. Download "Windows Server Hosting (.exe)" from:
+https://www.microsoft.com/net/download/windows
 2. Start the setup and follow the instructions
-3. Download latest release (ZIP) of PT Magic: https://github.com/Legedric/ptmagic/releases
+3. Download latest release (ZIP) of PT Magic:
+https://github.com/Legedric/ptmagic/releases
 4. Unpack the ZIP file to a location you want to use for PT Magic
 5. Copy all files located in "settings" to "PTMagic"
 6. Open "settings.general.json" with a text editor and adjust the settings to your needs
