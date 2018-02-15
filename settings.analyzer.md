@@ -50,7 +50,7 @@ Trend Currency to build the trend against. If set to "Fiat", the trend will take
 `Expected values: Market, Fiat`
 
 ## GlobalSettings
-Global settings for Profit Trailer properties
+Global settings for Profit Trailer properties.
 
 #### SettingName
 UNIQUE name of your setting
@@ -58,11 +58,33 @@ UNIQUE name of your setting
 `Expected values: String`
 
 #### TriggerConnection
-Define if triggers will be connected by AND or OR
+Define if triggers will be connected by AND or OR.
 
 `Expected values: AND, OR`
 
 #### Triggers
-Define if triggers will be connected by AND or OR
+Your triggers for this setting
 
-`Expected values: AND, OR`
+##### MarketTrendName
+Reference to the market trend specified above.
+
+`Expected values: Existing market trend name`
+
+##### MaxChange
+Maximum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+##### MinChange
+Minimum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+#### PairsProperties
+Properties for PAIRS.PROPERTIES
+
+#### DCAProperties
+Properties for DCA.PROPERTIES
+
+#### IndicatorsProperties
+Properties for INDICATORS.PROPERTIES
