@@ -3,5 +3,5 @@ Profit Trailer Magic is a **powerful and free addon** for the cryptocurrency tra
 # Quick Start
 1. Download latest release of PT Magic:
 
-... https://github.com/Legedric/ptmagic/releases
+...https://github.com/Legedric/ptmagic/releases
 
