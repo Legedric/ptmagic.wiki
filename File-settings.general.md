@@ -2,7 +2,33 @@ This is a description of the general settings of the Profit Trailer Magic applic
 
 # Application
 ### IsEnabled
-This enables or disables the application in general.
+Enables the application in general.
 
 `Default: true`  
 `Expected values: true, false`
+
+### TestMode
+Enables the test mode of PT Magic. When TestMode is enabled, no Profit Trailer files will be changed.
+
+`Default: true`  
+`Expected values: true, false`
+
+### ProfitTrailerPath
+Absolute filepath to the Profit Trailer root directory.
+
+### AlwaysLoadDefaultBeforeSwitch
+When this is activated, PT Magic will always reload "Default" settings whenever it switches to another setting. This may be helpful if you are mostly using offset values, to ensure that the offset is taking the default value and not an already adjusted value.
+
+`Default: false`  
+`Expected values: true, false`
+
+### FloodProtectionMinutes
+Number of minutes to wait before switchting a setting back again. If a price trend is just zig-zagging around its trigger, you may want to protect your settings from getting switched back and forth every minute
+
+`Default: 15`  
+`Expected values: Integer`
+
+### Exchange
+The exchange you are running your Profit Trailer on.
+
+`Expected values: Bittrex, Binance, Poloniex`
