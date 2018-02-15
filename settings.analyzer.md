@@ -88,3 +88,48 @@ Properties for DCA.PROPERTIES
 
 #### IndicatorsProperties
 Properties for INDICATORS.PROPERTIES
+
+## SingleMarketSettings
+Single market/pair settings for Profit Trailer properties.
+
+#### SettingName
+UNIQUE name of your setting
+
+`Expected values: String`
+
+#### TriggerConnection
+Define if triggers will be connected by AND or OR.
+
+`Expected values: AND, OR`
+
+#### Triggers
+Your triggers for this setting
+
+##### MarketTrendName
+Reference to the market trend specified above.
+
+`Expected values: Existing market trend name`
+
+##### MarketTrendRelation
+The relation of the single market trend. Relative = Single market trend compared relative to the market trend / Absolute = Single market trend viewn on its own
+
+`Expected values: Relative, Absolute`
+
+##### MaxChange
+Maximum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+##### MinChange
+Minimum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+#### PairsProperties
+Properties for PAIRS.PROPERTIES
+
+#### DCAProperties
+Properties for DCA.PROPERTIES
+
+#### IndicatorsProperties
+Properties for INDICATORS.PROPERTIES
