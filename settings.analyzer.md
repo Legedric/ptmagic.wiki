@@ -19,7 +19,7 @@ Excludes the main currency (for example BTC) from market trend analysis on CoinM
 `Default: true`  
 `Expected values: true, false`
 
-### MarketTrends
+## MarketTrends
 A collection of market trends.
 
 #### Name
@@ -48,3 +48,21 @@ Trend Currency to build the trend against. If set to "Fiat", the trend will take
 
 `Default: Market`  
 `Expected values: Market, Fiat`
+
+## GlobalSettings
+Global settings for Profit Trailer properties
+
+#### SettingName
+UNIQUE name of your setting
+
+`Expected values: String`
+
+#### TriggerConnection
+Define if triggers will be connected by AND or OR
+
+`Expected values: AND, OR`
+
+#### Triggers
+Define if triggers will be connected by AND or OR
+
+`Expected values: AND, OR`
