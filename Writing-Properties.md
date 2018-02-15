@@ -8,6 +8,14 @@ By using a preset file, you are able to load a complete file (for example PAIRS.
 The file has to be located in the folder "_presets/SETTINGNAME/" to be found by PTMagic.
 
 `"PairsProperties": {`  
-`   "File": "PAIRS.PROPERTIES"`  
+`"File": "PAIRS.PROPERTIES"`  
+`},`
+
+## 2. Using a collection of properties
+When you are using a collection of properties, you are able to specifically overwrite only single properties of your settings and leave the rest as it currently is.
+
+`"PairsProperties": {`  
+`"ALL_buy_value": -0.9,`  
+`"ALL_trailing_profit": 0.15`  
 `},`
 
