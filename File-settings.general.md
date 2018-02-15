@@ -32,3 +32,28 @@ Number of minutes to wait before switchting a setting back again. If a price tre
 The exchange you are running your Profit Trailer on.
 
 `Expected values: Bittrex, Binance, Poloniex`
+
+# Monitor
+### Port
+The port to run your monitor on.
+
+`Default: 5000`  
+`Expected values: Integer`
+
+### GraphIntervalMinutes
+The interval for the monitor market trend graph to draw points.
+
+`Default: 60`  
+`Expected values: Integer`
+
+### RefreshSeconds
+The refresh interval of your monitor main page.
+
+`Default: 30`  
+`Expected values: Integer`
+
+### LinkPlatform
+The platform to which the pair name will link if you click on it.
+
+`Default: TradingView`  
+`Expected values: TradingView, Exchange`
