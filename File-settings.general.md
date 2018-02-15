@@ -57,3 +57,39 @@ The platform to which the pair name will link if you click on it.
 
 `Default: TradingView`  
 `Expected values: TradingView, Exchange`
+
+# Backup
+### IsEnabled
+Enables a backup procedure for your properties files. Before every switch PT Magic will backup the current properties.
+
+`Default: true`  
+`Expected values: true, false`
+
+### MaxHours
+Max number of hours to keep backup files
+
+`Default: 48`  
+`Expected values: Integer`
+
+# Telegram
+### IsEnabled
+Enables PT Magic to send Telegram messages
+
+`Default: false`  
+`Expected values: true, false`
+
+### BotToken
+Your Telegram bot token
+
+`Expected values: String`
+
+### ChatId
+Your Telegram Chat ID
+
+`Expected values: Integer`
+
+### SilentMode
+If SilentMode is active, no notification sound or vibration will happen when the bot sends a Telegram message
+
+`Default: false`  
+`Expected values: true, false`
