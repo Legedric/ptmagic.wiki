@@ -28,7 +28,7 @@ In general this is even more conservative compared to the "Relative" setting but
 # Settings for your PAIRS.PROPERTIES
 To set a property for a single market you may use the following ways:
 
-**Using ALL_:**    
+**Using "ALL_" prefix:**    
 `"PairsProperties": {`  
 `"ALL_trailing_profit_OFFSETPERCENT": -10,`  
 `"ALL_sell_value_OFFSETPERCENT": -30,`  
@@ -42,4 +42,12 @@ To set a property for a single market you may use the following ways:
 `"sell_value_OFFSETPERCENT": -30,`  
 `"sell_only_mode": true,`  
 `"DCA_enabled": false`  
+`}`  
+
+**Result for both:**  
+`"PairsProperties": {`  
+`"BTC-ZCL_trailing_profit_OFFSETPERCENT": -10,`  
+`"BTC-ZCL_sell_value_OFFSETPERCENT": -30,`  
+`"BTC-ZCL_sell_only_mode": true,`  
+`"BTC-ZCL_DCA_enabled": false`  
 `}`  
