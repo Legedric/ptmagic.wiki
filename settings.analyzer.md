@@ -1,0 +1,50 @@
+This is a description of the analyzer settings of the Profit Trailer Magic application.
+
+# MarketAnalyzer
+### StoreDataMaxHours
+Number of hours to store market data.
+
+`Default: 24`  
+`Expected values: Integer`
+
+### IntervalMinutes
+Interval in minutes for PTMagic to check market trends and triggers
+
+`Default: 5`  
+`Expected values: Integer`
+
+### ExcludeMainCurrency
+Excludes the main currency (for example BTC) from market trend analysis on CoinMarketCap
+
+`Default: true`  
+`Expected values: true, false`
+
+### MarketTrends
+A collection of market trends.
+
+#### Name
+UNIQUE market trend name (to be referenced by your triggers below)
+
+`Expected values: String`
+
+#### Platform
+Platform to grab prices from.
+
+`Expected values: CoinMarketCap, Exchange`
+
+#### MaxMarkets
+Number of markets/pairs to analyze sorted by 24h volume in descending order.  
+Setting this to 0 will be equivalent to ALL.
+
+`Expected values: Integer`
+
+#### TrendMinutes
+Number of minutes to build a trend (1440 = 24h, 720 = 12h, 60 = 1h)
+
+`Expected values: Integer`
+
+#### TrendCurrency
+Trend Currency to build the trend against. If set to "Fiat", the trend will take the USD value of your main currency into account to build the trend.
+
+`Default: Market`  
+`Expected values: Market, Fiat`
