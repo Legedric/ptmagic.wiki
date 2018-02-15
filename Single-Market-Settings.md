@@ -10,7 +10,7 @@ When this setting is set to "Relative", PT Magic will take the current global ma
 
 This is extremely useful to keep yourself protected for example from getting into a Pump and Dumb situation, but to also stay trading when the market in general is making a bigger move.
 
-> **Example**
-> The current trend "Bittrex 24h" for the pair "BTC-ZCL" is at +19% and your trigger for a P&D protection is set to 10%
-> The current global market trend "Bittrex 24h" is on a rise and at +15%
+> **Example**  
+> The current trend "Bittrex 24h" for the pair "BTC-ZCL" is at +19% and your trigger for a P&D protection is set to 10%  
+> The current global market trend "Bittrex 24h" is on a rise and at +15%  
 > The trigger will NOT set single market settings for BTC-ZCL as the +19% are only a +5% relative to the market in general.
