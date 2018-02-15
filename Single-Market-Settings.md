@@ -29,7 +29,7 @@ In general this is even more conservative compared to the "Relative" setting but
 To set a property for a single market you may use the following ways:
 
 **Using ALL_:**    
-"PairsProperties": {`  
+`"PairsProperties": {`  
 `"ALL_trailing_profit_OFFSETPERCENT": -10,`  
 `"ALL_sell_value_OFFSETPERCENT": -30,`  
 `"ALL_sell_only_mode": true,`  
@@ -37,7 +37,7 @@ To set a property for a single market you may use the following ways:
 `}`  
 
 **Using no prefix:**  
-"PairsProperties": {`  
+`"PairsProperties": {`  
 `"trailing_profit_OFFSETPERCENT": -10,`  
 `"sell_value_OFFSETPERCENT": -30,`  
 `"sell_only_mode": true,`  
