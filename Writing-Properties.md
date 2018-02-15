@@ -7,7 +7,7 @@ In general you have two options to specify settings for Profit Trailer to get us
 By using a preset file, you are able to load a complete file (for example PAIRS.PROPERTIES) and apply them to your Profit Trailer settings.  
 The file has to be located in the folder "_presets/SETTINGNAME/" to be found by PTMagic.
 
-`Example:`  
+**Example:**  
 `"PairsProperties": {`  
 `"File": "PAIRS.PROPERTIES"`  
 `}`
@@ -15,7 +15,7 @@ The file has to be located in the folder "_presets/SETTINGNAME/" to be found by 
 ## 2. Using a collection of properties
 When you are using a collection of properties, you are able to specifically overwrite only single properties of your settings and leave the rest as it currently is.
 
-`Example:`  
+**Example:**  
 `"PairsProperties": {`  
 `"ALL_buy_value": -0.9,`  
 `"ALL_trailing_profit": 0.15`  
@@ -24,17 +24,17 @@ When you are using a collection of properties, you are able to specifically over
 # Flat values
 You can set a Profit Trailer property to a specific new value to fully overwrite the old value.
 
-`Example:`  
+**Example:**  
 `"ALL_buy_value": -0.9`  
 
 # Offset by value
 You can set a Profit Trailer property to a an offset of the current value BY a fixed value.
 
-`Example:`  
+**Example:**  
 `"ALL_buy_value_OFFSET": -0.1`  
 
 # Offset by percent
 You can set a Profit Trailer property to a an offset of the current value BY a percentual value of the old value.
 
-`Example:`  
+**Example:**  
 `"ALL_buy_value_OFFSETPERCENT": -30`  
