@@ -1,5 +1,6 @@
 ### Getting Started
-- [Windows](https://github.com/Legedric/ptmagic/wiki/Quick-Start-Windows)
+- [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
+- [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
