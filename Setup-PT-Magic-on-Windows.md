@@ -38,4 +38,6 @@
 11. **Run** "Start PTMagic Monitor.cmd" to start the monitoring service  
    **_Important:_** After you start teh Monitor service, keep the window open. This is basically the web server that provides the monitoring service. You may minimize it of course, but do not close it or you will no longer able to access the monitor.
 
+![](https://i.imgur.com/E0o5GEK.png)
+
 12. **Navigate** to http://localhost:5000 to open the monitor  
