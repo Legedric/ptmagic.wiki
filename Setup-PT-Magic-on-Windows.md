@@ -2,6 +2,8 @@
 
    https://www.microsoft.com/net/download/windows  
 
+   ![](https://i.imgur.com/U7veyil.png)
+
 2. Start the setup and follow the instructions  
 
 3. Download latest release (ZIP) of PT Magic:
