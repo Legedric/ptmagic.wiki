@@ -1,4 +1,4 @@
-## Quick Start (Linux)
+## Quick Start
 To run PTMagic on a Linux server you have to install .NET Core and a webserver. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
 ### Download and setup ASP.NET Core
