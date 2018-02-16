@@ -1,4 +1,14 @@
-Profit Trailer Magic is a **powerful and free addon** for the cryptocurrency trading bot Profit Trailer.
+## What is this?
+_Profit Trailer Magic_ is a **powerful and free addon** for the cryptocurrency trading bot [Profit Trailer](http://www.profittrailer.com).  
+
+This addon provides the following key features:  
+- Observe your trading markets for different timeframes
+- Handle Profit Trailer settings based on market conditions
+- Handle single market exceptions (for example to protect you from pump & dumps)
+- Easy to use monitoring
+- DCA calculator using your Profit Trailer settings
+- Detailed analyzation of your sales
+
 
 ## What do I need?
 - [Profit Trailer](http://www.profittrailer.com)
@@ -13,3 +23,12 @@ PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Pol
 
 ### Linux Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
+
+## Is it really free? Why?
+**Yes it is!**  
+Software development is our passion and we are having more than 20 years of experience in that field of work (we do that actually for a living). After spending valuable BTC already for the Profit Trailer license, we did not want to spend any extra money on other addons. So after we put some thought into this, we just decided to develop something on our own for ourselves.  
+  
+_PT Magic_ is a project we are working on in our spare time only and after we finished version 1.0 after just 2 weeks of (spare) time we decided to make it available to the public.
+
+## Is there any support available?
+Yes, kinda. If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues). Right now we do not plan to offer support via any other channel.
