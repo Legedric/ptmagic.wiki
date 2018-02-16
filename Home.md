@@ -21,7 +21,7 @@ PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Pol
 - None...
 
 ## How do I set it up?
-### Windows Setup
+### Windows Setup (Recommended)
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 
 ### Linux Setup
