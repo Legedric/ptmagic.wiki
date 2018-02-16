@@ -5,7 +5,7 @@ Profit Trailer Magic is a **powerful and free addon** for the cryptocurrency tra
 - A computer to run Profit Trailer and PT Magic on
 
 ## On which exchanges does it work?
-PT Magic is currently working on **Bittrex* and **Binance**. We plan to add Poloniex soon.
+PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
 
 ## How do I set it up?
 ### Windows Setup
