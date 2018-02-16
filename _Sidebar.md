@@ -10,4 +10,4 @@
 ### Guides
 - [Writing Properties](https://github.com/Legedric/ptmagic/wiki/Writing-Properties)
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
-- [DCA-Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
+- [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
