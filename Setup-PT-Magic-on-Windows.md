@@ -1,4 +1,4 @@
-# Quick Start
+## Quick Start
 1. Download "Windows Server Hosting (.exe)" here:
 
    https://www.microsoft.com/net/download/windows
