@@ -18,9 +18,13 @@
 
    _Hint:_ Double check the setting for "**ProfitTrailerPath**" and "**Exchange**" as if they are not correct, you will run into issues.
 
+![](https://profit-trailer-magic.com/wiki/Setup/PTMSettings.general.PNG)
+
 7. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
 8. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root  
+
+![](https://profit-trailer-magic.com/wiki/Setup/PTMapplication.settings.PNG
 
 9. **Run** "Start PTMagic.cmd" and wait for it to complete its first run  
 
