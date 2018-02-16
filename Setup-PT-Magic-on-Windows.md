@@ -8,12 +8,15 @@
 
 3. Download latest release (ZIP) of PT Magic:
 
-   https://github.com/Legedric/ptmagic/releases
+   https://github.com/Legedric/ptmagic/releases  
+
 4. Unpack the ZIP file to a location you want to use for PT Magic  
 
-5. Copy all files located in "_default settings" to "PTMagic"  
+5. Copy all files and the folder "Monitor" located in "_default settings" to "PTMagic"  
 
 6. Open "settings.general.json" with a text editor and adjust the settings to your needs  
+
+   _Hint:_ Double check the setting for "ProfitTrailerPath" and "Exchange" as if they are not correct, you will run into issues.
 
 7. Open "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
