@@ -21,7 +21,6 @@
 7. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
 8. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root  
-_Hint:_ Double check the setting for "PTMagicBasePath" as if this is not correct, you will run into issues.
 
 9. **Run** "Start PTMagic.cmd" and wait for it to complete its first run  
 
