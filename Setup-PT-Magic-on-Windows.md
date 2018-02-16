@@ -36,5 +36,6 @@
    **_Important:_** When you start PT Magic for the very first time it may take **up to 15 minutes** for it to grab all the necessary data from your exchange. After this first run it will only take a couple of seconds for each run to complete.
 
 11. **Run** "Start PTMagic Monitor.cmd" to start the monitoring service  
+   **_Important:_** After you start teh Monitor service, keep the window open. This is basically the web server that provides the monitoring service. You may minimize it of course, but do not close it or you will no longer able to access the monitor.
 
 12. **Navigate** to http://localhost:5000 to open the monitor  
