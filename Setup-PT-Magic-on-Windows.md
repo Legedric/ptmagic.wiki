@@ -16,7 +16,7 @@
 
 6. **Copy** your PAIRS.PROPERTIES, DCA.PROPERTIES and INDICATORS.PROPERTIES from your Profit Trailer "trading" directory to "_presets/Default/" in "PTMagic"
 
-   _Hint:_ This will take your personal Profit Trailer settings as default settings.
+   _Hint:_ This will take your personal Profit Trailer settings as default settings for PT Magic.
 
 7. **Open** "settings.general.json" with a text editor and adjust the settings to your needs  
 
