@@ -15,7 +15,6 @@ You experiment with some values by entering them into the fields shown below.
 
 In this example we set a "Max Cost" of 0.0012, 6 pairs and a maximum of 5 DCA levels. The table now shows the point where our balance (0.18139279) will be exhausted (red numbers). As you can see the 0.0012 BTC is the value in the uper left cell for buying 1 charge of a pair with DCA level 0.
 
-![](http://profit-trailer-magic.com/wiki/DCA2.PNG)
 
 Using 5 DCA levels means that our balance will work for 4 pairs if ALL pairs use the maximum DCA of 5. The other box above the table shows that we will exceed our balance by 27.02% which is ok assuming that not all pairs will go down to 5 DCA levels. Having 6 pairs the maximum DCA would be 4. So if you want to be absolutely safe, use these values.
 
