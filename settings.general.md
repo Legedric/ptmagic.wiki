@@ -16,6 +16,16 @@ Enables the test mode of PT Magic. When TestMode is enabled, no Profit Trailer f
 ### ProfitTrailerPath
 Absolute filepath to the Profit Trailer root directory.
 
+### Exchange
+The exchange you are running your Profit Trailer on.
+
+`Expected values: Bittrex, Binance, Poloniex`
+
+### StartBalance
+The balance you had in your wallet when you started working with Profit Trailer
+
+`Expected values: Float`
+
 ### AlwaysLoadDefaultBeforeSwitch
 When this is activated, PT Magic will always reload "Default" settings whenever it switches to another setting. This may be helpful if you are mostly using offset values, to ensure that the offset is taking the default value and not an already adjusted value.
 
@@ -27,11 +37,6 @@ Number of minutes to wait before switchting a setting back again. If a price tre
 
 `Default: 15`  
 `Expected values: Integer`
-
-### Exchange
-The exchange you are running your Profit Trailer on.
-
-`Expected values: Bittrex, Binance, Poloniex`
 
 # Monitor
 ### Port
