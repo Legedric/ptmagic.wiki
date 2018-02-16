@@ -1,4 +1,5 @@
 1. **Backup** your Profit Trailer directory
+
    _Explanation:_ This is just a safety step in case anything goes wrong you do not loose any data.
 
 2. **Download** "Windows Server Hosting (.exe)" here:
