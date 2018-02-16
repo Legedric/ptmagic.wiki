@@ -17,6 +17,9 @@ This addon provides the following key features:
 ## On which exchanges does it work?
 PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
 
+## Known Issues
+- At the moment it is **not* possible to change the port of the monitor website. For now it is only running on port 5000, no matter what you specify in your settings. We are already working on a fix for this.
+
 ## How do I set it up?
 ### Windows Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
