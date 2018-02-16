@@ -29,7 +29,7 @@ The balance you had in your wallet when you started working with Profit Trailer
 ### AlwaysLoadDefaultBeforeSwitch
 When this is activated, PT Magic will always reload "Default" settings whenever it switches to another setting. This may be helpful if you are mostly using offset values, to ensure that the offset is taking the default value and not an already adjusted value.
 
-`Default: false`  
+`Default: true`  
 `Expected values: true, false`
 
 ### FloodProtectionMinutes
