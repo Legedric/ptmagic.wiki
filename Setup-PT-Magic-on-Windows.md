@@ -1,5 +1,4 @@
-1. **Backup** your Profit Trailer directory
-
+1. **Backup** your Profit Trailer directory  
    _Info:_ This is just a safety step in case anything goes wrong you do not loose any data.
 
 2. **Download** "Windows Server Hosting (.exe)" here:
@@ -18,16 +17,13 @@
 
 6. **Copy** all files and the folder "Monitor" located in "_default settings" to "PTMagic"  
 
-7. **Copy** your PAIRS.PROPERTIES, DCA.PROPERTIES and INDICATORS.PROPERTIES from your Profit Trailer "trading" directory to "_presets/Default/" in "PTMagic"
-
+7. **Copy** your PAIRS.PROPERTIES, DCA.PROPERTIES and INDICATORS.PROPERTIES from your Profit Trailer "trading" directory to "_presets/Default/" in "PTMagic"  
    _Hint:_ This will take your personal Profit Trailer settings as default settings for PT Magic.
 
-8. **Open** Your "application.properties" file of Profit Trailer and change the variable **trading.logHistory** to something high like _9999_.
-
+8. **Open** Your "application.properties" file of Profit Trailer and change the variable **trading.logHistory** to something high like _9999_.  
    _Hint:_ This will make sure that Profit Trailer keeps your sales log entries for nearly forever and you keep your sales statistics.
 
 9. **Open** "settings.general.json" with a text editor and adjust the settings to your needs  
-
    _Hint:_ Double check the setting for "**ProfitTrailerPath**" and "**Exchange**" as if they are not correct, you will run into issues.
 
    **Example:**  
@@ -35,7 +31,8 @@
 
 10. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
-11. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root directory.
+11. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root directory.  
+   _Hint:_ This is necessary for the monitor to get the data from the PT Magic bot.
 
    **Example:**  
    ![](http://profit-trailer-magic.com/wiki/Setup/PTMapplication.settings.PNG)
@@ -48,6 +45,5 @@
 
     ![](https://i.imgur.com/E0o5GEK.png)
 
-14. **Navigate** to http://localhost:5000 to open the monitor
-
+14. **Navigate** to http://localhost:5000 to open the monitor  
    _Hint:_ Change the 5000 to the port you specified in your "settings.general.json" file. 5000 is the default port for the PT Magic monitor.
