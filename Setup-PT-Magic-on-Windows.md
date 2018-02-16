@@ -16,7 +16,7 @@
 
 6. **Open** "settings.general.json" with a text editor and adjust the settings to your needs  
 
-   _Hint:_ Double check the setting for "ProfitTrailerPath" and "Exchange" as if they are not correct, you will run into issues.
+   _Hint:_ Double check the setting for "**ProfitTrailerPath**" and "**Exchange**" as if they are not correct, you will run into issues.
 
 7. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
