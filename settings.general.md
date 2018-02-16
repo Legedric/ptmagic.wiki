@@ -19,7 +19,7 @@ Absolute filepath to the Profit Trailer root directory.
 ### Exchange
 The exchange you are running your Profit Trailer on.
 
-`Expected values: Bittrex, Binance, ~~Poloniex~~`
+`Expected values: Bittrex, Binance`
 
 ### StartBalance
 The balance you had in your wallet when you started working with Profit Trailer
