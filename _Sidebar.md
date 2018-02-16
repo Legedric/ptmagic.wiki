@@ -1,5 +1,5 @@
-### Welcome
-- [Quick Start](https://github.com/Legedric/ptmagic/wiki)
+### Getting Started
+- [Windows](https://github.com/Legedric/ptmagic/QuickStartWindows)
 
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
