@@ -45,3 +45,5 @@
     ![](https://i.imgur.com/E0o5GEK.png)
 
 13. **Navigate** to http://localhost:5000 to open the monitor  
+
+_Hint:_ Change the 5000 to the port you specified in your "settings.general.json" file. 5000 is the default port for the PT Magic monitor.
