@@ -30,5 +30,8 @@ Software development is our passion and we are having more than 20 years of expe
   
 _PT Magic_ is a project we are working on in our spare time only and after we finished version 1.0 after just 2 weeks of (spare) time we decided to make it available to the public.
 
+## That's awesome! How can I support this project?
+To support our project PT Magic, just start your **PT Magic monitor** and navigate to **"Donate"** in the main menu. Of course we are **very happy for any donation** we receive to support this project and to keep us motivated to develop new features to make your and our own experience of using Profit Trailer even better.
+
 ## Is there any support available?
 Yes, kinda. If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues). Right now we do not plan to offer support via any other channel.
