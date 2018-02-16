@@ -31,7 +31,7 @@
 
 9. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
-10. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root  
+10. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root directory.
 
    **Example:**  
    ![](http://profit-trailer-magic.com/wiki/Setup/PTMapplication.settings.PNG)
