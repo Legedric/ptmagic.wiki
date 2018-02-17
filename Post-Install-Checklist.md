@@ -24,5 +24,7 @@ After starting PTMagic monitor you should see a window with outputs similar to t
 
 This indicates that the webserver is running at port 5000 now. If you changed the port in your **settings.general.json** then you will see another port number in the message. You should now be able to open a browser **on the same machine** and browse to "http://localhost:5000"
 
-### PT Magic monitor is working
 ### Start Balance is set
+Make sure you set a start balance in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
+
+**PT Magic** uses this value to add the sales from the **Profit Trailer** sales log to and calculate your current balance. That's because **PT Magic** has no access to your exchange like **Profit Trailer** does using your API keys.
