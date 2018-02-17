@@ -49,9 +49,13 @@ Add as many trend definitions to the ""MarketTrends" section as you need and def
 >           "TrendCurrency": "Fiat"
 >         }
 
+So if you don't care about the CMC market prices and want to focus on your exchange just delete the first market trend block.
+
 ## Defining triggers
 
 Triggers can be defined for ALL pairs (GlobalSettings) or single pairs (SingleMarketSettings). Having them for single pairs allows **PT Magic** to set sell only mode for only one pair when it's pumped or crashing.
+
+**PT Magic** does not use all coins from the exchange to calculate the trend. Which markets are taken into account depends on the trading settings in your **Profit Trailer** PAIRS.PROPERTIES file. If you use a whitelist of pairs only the markets in this list is used. If you trade ALL pairs (even with a blacklist) the top x pairs (by volume) are used. x is the number you define with the property "MaxMarkets" in the settings.analyzer.json for this market trend block (50 in the default files).
 
 **PT Magic** checks the triggers for all market trends. If one or more triggers match some properties in the **Profit Trailer** files are updated with the values you want.
 
