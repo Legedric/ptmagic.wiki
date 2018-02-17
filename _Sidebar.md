@@ -1,4 +1,5 @@
 ### Getting Started
+- [How it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 - [General](https://github.com/Legedric/ptmagic/wiki/)
 - [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
