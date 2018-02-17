@@ -1,4 +1,4 @@
-**Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both tool write to your bot .PROPERTIES files and there may be side effects.**
+**Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both tools write to your bot .PROPERTIES files and there may be side effects.**
 
 **Note:** As we are no Linux experts we are not able to support you with Linux specific issues.
 
@@ -6,7 +6,7 @@
 To run PTMagic on a Linux server you have to install .NET Core and a webserver. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
 ### Download and setup ASP.NET Core
-Click this [link](https://www.microsoft.com/net/learn/get-started/linuxubuntu) to find istructions to download and setup .NET Core on your Linux distribution (exampe is Ubuntu Linux). You only need to execute the first 2 topics:
+Click this [link](https://www.microsoft.com/net/learn/get-started/linuxubuntu) to find instructions to download and setup .NET Core on your Linux distribution (exampe is Ubuntu Linux). You only need to execute the first 2 topics:
 
 1. Add the dotnet product feed
 2. Install .NET SDK
