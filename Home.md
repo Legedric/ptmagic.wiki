@@ -14,7 +14,7 @@ This addon provides the following key features:
 - [Profit Trailer](http://www.profittrailer.com)
 - A computer to run Profit Trailer and PT Magic on
 
-**Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both tool write to your bot .PROPERTIES files and there may be side effects.**
+**Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both addons write to your bot .PROPERTIES files and there may be side effects and the addons will conflict with each other!**
 
 ## On which exchanges does it work?
 PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
