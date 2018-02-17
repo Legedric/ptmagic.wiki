@@ -11,6 +11,12 @@ Make sure you set the right exchange in your **settings.general.json** ([Details
 ![](https://i.imgur.com/k8Ez4IT.png)
 
 ### PT Magic service is running
+After starting PTMagic you should see a window with outputs similar to this:
+
+![](https://i.imgur.com/ncJGBwV.png)
+
+Note that at the first start PTMagic has to collect tons of data from the exchanges to build the market trends. This takes a few minutes, so the output above is what you see after the initial start is completed.
+
 ### PT Magic monitor webserver is running
 ### PT Magic monitor is working
 ### Start Balance is set
