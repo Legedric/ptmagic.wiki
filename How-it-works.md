@@ -57,6 +57,21 @@ Triggers can be defined for ALL pairs (GlobalSettings) or single pairs (SingleMa
 
 **PT Magic** does not use all coins from the exchange to calculate the trend. Which markets are taken into account depends on the trading settings in your **Profit Trailer** PAIRS.PROPERTIES file. If you use a whitelist of pairs only the markets in this list are used. If you trade ALL pairs (even with a blacklist) the top x pairs (by volume) are used. X is the number you define with the property "MaxMarkets" in the settings.analyzer.json for this market trend block (50 in the default files).
 
+>         {
+>           "Name": "Exchange12h",
+>           "Platform": "Exchange",
+>           "MaxMarkets": 50,
+>           "TrendMinutes": 720,
+>           "TrendCurrency": "Market"
+>         },
+>         {
+>           "Name": "Exchange24h",
+>           "Platform": "Exchange",
+>           "MaxMarkets": 50,
+>           "TrendMinutes": 1440,
+>           "TrendCurrency": "Market"
+>         },
+
 **PT Magic** checks the triggers for all market trends. If one or more triggers match some properties in the **Profit Trailer** files are updated with the values you want.
 
 >       {
