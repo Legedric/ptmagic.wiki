@@ -9,6 +9,7 @@ This addon provides the following key features:
 - DCA calculator using your Profit Trailer settings
 - Detailed analyzation of your sales
 
+See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 
 ## What do I need?
 - [Profit Trailer](http://www.profittrailer.com)
