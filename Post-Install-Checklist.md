@@ -21,7 +21,7 @@ After starting PTMagic you should see a window with outputs similar to this:
 
 Note that at the first start PTMagic has to collect tons of data from the exchanges to build the market trends. This takes a few minutes, so the output above is what you see after the initial start is completed.
 
-**Important** Leave this window open!
+**Important:** Leave this window open!
 
 ### PT Magic monitor webserver is running
 After starting PTMagic monitor you should see a window with outputs similar to this:
@@ -30,7 +30,7 @@ After starting PTMagic monitor you should see a window with outputs similar to t
 
 This indicates that the webserver is running at port 5000 now. If you changed the port in your **settings.general.json** then you will see another port number in the message. You should now be able to open a browser **on the same machine** and browse to "http://localhost:5000"
 
-**Important** Leave this window open!
+**Important:** Leave this window open!
 
 ### Start Balance is set
 Make sure you set a start balance in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
