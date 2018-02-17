@@ -19,7 +19,7 @@ After starting PTMagic you should see a window with outputs similar to this:
 
 ![](https://i.imgur.com/ncJGBwV.png)
 
-Note that at the first start PTMagic has to collect tons of data from the exchanges to build the market trends. This takes a few minutes, so the output above is what you see AFTER the initial start is completed. If you start the monitor before this it will not find the "_data/LastRuntimeSummary.json" file.
+Note that at the first start PTMagic has to collect tons of data from the exchanges to build the market trends. This takes a few minutes, so the output above is what you see AFTER the initial start is completed. If you start the monitor before this it will not find the "_data/LastRuntimeSummary.json" file and you will get an error message.
 
 **Important:** Leave this window open!
 
