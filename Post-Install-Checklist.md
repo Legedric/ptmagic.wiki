@@ -27,4 +27,6 @@ This indicates that the webserver is running at port 5000 now. If you changed th
 ### Start Balance is set
 Make sure you set a start balance in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
 
-**PT Magic** uses this value to add the sales from the **Profit Trailer** sales log to and calculate your current balance. That's because **PT Magic** has no access to your exchange like **Profit Trailer** does using your API keys.
+![](https://i.imgur.com/eLyjtnE.png)
+
+**PT Magic** uses this value to add the sales from the **Profit Trailer** sales log and calculate your current balance. That's because **PT Magic** has no access to your exchange like **Profit Trailer** does using your API keys.
