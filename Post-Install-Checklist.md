@@ -5,6 +5,10 @@ Make sure the path in your **settings.general.json** points to the folder where 
 
 ![](https://i.imgur.com/Mu4pvi4.png)
 
+For the monitor to work you need to set this path in the **appsettings.json** in the **monitor** folder, too.
+
+![](https://i.imgur.com/0HTPOMA.png)
+
 ### Exchange is correct
 Make sure you set the right exchange in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
 
