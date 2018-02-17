@@ -47,5 +47,7 @@
 
     ![](https://i.imgur.com/E0o5GEK.png)
 
-14. **Navigate** to http://localhost:5000 to open the monitor  
+14. **Navigate** to http://localhost:5000 **on the same machine/server** to open the monitor  
    _Hint:_ Change the 5000 to the port you specified in your "settings.general.json" file. 5000 is the default port for the PT Magic monitor.
+
+15. If something is not working as expected please have a look at our [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist).
