@@ -8,6 +8,7 @@
 - [settings.analyzer](https://github.com/Legedric/ptmagic/wiki/settings.analyzer)
 
 ### Guides
+- [Updating PT Magic](https://github.com/Legedric/ptmagic/wiki/Updating-PT-Magic)
 - [Writing Properties](https://github.com/Legedric/ptmagic/wiki/Writing-Properties)
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
 - [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
