@@ -19,9 +19,6 @@ This addon provides the following key features:
 ## On which exchanges does it work?
 PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
 
-## Known Issues
-- None...
-
 ## How do I set it up?
 ### Windows Setup (Recommended)
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
