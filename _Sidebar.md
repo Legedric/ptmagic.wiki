@@ -4,6 +4,9 @@
 - [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 
+### Troubleshooting
+- [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist)
+
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
 - [settings.analyzer](https://github.com/Legedric/ptmagic/wiki/settings.analyzer)
