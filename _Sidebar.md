@@ -6,7 +6,7 @@
 
 ### Troubleshooting
 - [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist)
-- [Common Errors} (https://github.com/Legedric/ptmagic/wiki/Common-Errors)
+- [Common Errors](https://github.com/Legedric/ptmagic/wiki/Common-Errors)
 
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
