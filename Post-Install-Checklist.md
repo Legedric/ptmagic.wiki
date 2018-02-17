@@ -19,9 +19,14 @@ After starting PTMagic you should see a window with outputs similar to this:
 
 ![](https://i.imgur.com/ncJGBwV.png)
 
-Note that at the first start PTMagic has to collect tons of data from the exchanges to build the market trends. This takes a few minutes, so the output above is what you see AFTER the initial start is completed. If you start the monitor before this it will not find the "_data/LastRuntimeSummary.json" file and you will get an error message.
-
 **Important:** Leave this window open!
+
+### PT Magic service finished its initial run
+After you have completed the installation of **PT Magic** and started the application it has to finish its first run. This can take up to 10-15 minutes because it collects a lot of data from the exchange for the last 24 hours to build the market trends. After this it creates a summary file in the _data folder the monitor uses.
+
+The **PT Magic** window should show messages like that if its finished:
+
+![](https://i.imgur.com/ncJGBwV.png)
 
 ### PT Magic monitor webserver is running
 After starting PTMagic monitor you should see a window with outputs similar to this:
