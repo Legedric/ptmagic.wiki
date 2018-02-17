@@ -1,4 +1,6 @@
-**Important: As we are no Linux experts we are not able to support you with Linux specific issues.**
+**Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both tool write to your bot .PROPERTIES files and there may be side effects.**
+
+**Note:** As we are no Linux experts we are not able to support you with Linux specific issues.
 
 ## Quick Start
 To run PTMagic on a Linux server you have to install .NET Core and a webserver. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
