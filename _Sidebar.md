@@ -12,6 +12,7 @@
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
 - [settings.analyzer](https://github.com/Legedric/ptmagic/wiki/settings.analyzer)
+- [Manually Updating Settings](https://github.com/Legedric/ptmagic/wiki/Manually-updating-settings)
 
 ### Guides
 - [Updating PT Magic](https://github.com/Legedric/ptmagic/wiki/Updating-PT-Magic)
