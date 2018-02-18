@@ -1,4 +1,4 @@
-If you want to change some settings for **Profit Trailer** while **PT Magic* is running make sure you change them in 2 files. For example if you want to change the number of pairs update it in:
+If you want to change some settings for **Profit Trailer** while **PT Magic** is running make sure you change them in 2 files. For example if you want to change the number of pairs update it in:
 
 * **Profit Trailer** ./trading/PAIRS.PROPERTIES
 * **PT Magic** ./_presets/Default/PAIRS.PROPERTIES
