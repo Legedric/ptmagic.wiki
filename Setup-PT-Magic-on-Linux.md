@@ -11,6 +11,12 @@ Click this [link](https://www.microsoft.com/net/learn/get-started/linuxubuntu) t
 1. Add the dotnet product feed
 2. Install .NET SDK
 
+**Note:** It seems that you also need to install the .NET framework runtime package store with 
+
+> apt-get install aspnetcore-store-2.0.5
+
+This installs a lot of packages for offline usage that is needed by ASP.NET Core (PT Magic monitor).
+
 ### Setup PTMagic monitor website
 To access the PTMagic monitor website (running on port 5000) you need to install and configure the Apache webserver on your machine and setup a reverse proxy for port 80. An example walk through can be found [here](https://blog.todotnet.com/2017/07/publishing-and-running-your-asp-net-core-project-on-linux/).
 
