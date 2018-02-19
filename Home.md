@@ -17,7 +17,7 @@ See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 
 **Important: Please do not install PTMagic if you are already running Profit Trailer Feeder.** Both addons write to your bot .PROPERTIES files and there may be side effects and the addons will conflict with each other!
 
-If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).
+If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26) and [this](https://github.com/Legedric/ptmagic/issues/22). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).
 
 ## On which exchanges does it work?
 PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
