@@ -17,11 +17,11 @@ To access the PTMagic monitor website (running on port 5000) you need to install
 ### Configure PT Magic
 After installing .NET Core proceed with step 4 of the [windows guide](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
 
-> dotnet run PTMagic.dll
+> dotnet PTMagic.dll
 
 and the monitor application with
 
-> dotnet run Monitor/Monitor.dll
+> dotnet Monitor/Monitor.dll
 
 
 If something is not working as expected please have a look at our [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist) and [FAQ](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips).
