@@ -31,15 +31,21 @@
    **Example:**  
    ![](http://profit-trailer-magic.com/wiki/Setup/PTMSettings.general.PNG)
 
+    **Important:** Please check that you used _**DOUBLE**_ backslashes in the Path, not SINGLE backslashes. Otherwise you get the follwing error:
+
+    `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
+
 10. **Open** "settings.analyzer.json" with a text editor and adjust the settings to your needs  
 
 11. **Open** "Monitor/appsettings.json" with a text editor and adjust the PTMagicBasePath to your PT Magic root directory.  
    _Hint:_ This is necessary for the monitor to get the data from the PT Magic bot.
 
+    **Important:** Please check that you used _**DOUBLE**_ backslashes in the Path, not SINGLE backslashes. Otherwise you get the follwing error:
+
+    `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
+
    **Example:**  
    ![](http://profit-trailer-magic.com/wiki/Setup/PTMapplication.settings.PNG)
-
-**Important:** Please check that you used _**DOUBLE**_ backslashes in the Path, not SINGLE backslashes.
 
 12. **Run** "Start PTMagic.cmd" and wait for it to complete its first run  
    **_Important:_** When you start PT Magic for the very first time it may take **up to 15 minutes** for it to grab all the necessary data from your exchange. After this first run it will only take a couple of seconds for each run to complete.
