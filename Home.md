@@ -29,6 +29,9 @@ PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Pol
 ### Linux Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 
+### MacOS Setuo
+[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
+
 ## Is it really free? Why?
 **Yes it is!**  
 Software development is our passion and we are having more than 20 years of experience in that field of work (we do that actually for a living). After spending valuable BTC already for the Profit Trailer license, we did not want to spend any extra money on other addons. So after we put some thought into this, we just decided to develop something on our own for ourselves.  
