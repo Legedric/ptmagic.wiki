@@ -8,6 +8,7 @@
 ### Troubleshooting
 - [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist)
 - [Common Errors](https://github.com/Legedric/ptmagic/wiki/Common-Errors)
+- [FAQ and Tips](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
 
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
@@ -20,4 +21,3 @@
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
 - [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
 - [Sales Analyzer](https://github.com/Legedric/ptmagic/wiki/Sales-Analyzer)
-- [FAQ and Tips](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
