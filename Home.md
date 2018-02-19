@@ -16,6 +16,7 @@ See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 - A computer to run Profit Trailer and PT Magic on
 
 **Important: Please do not install PTMagic if you are already running Profit Trailer Feeder.** Both addons write to your bot .PROPERTIES files and there may be side effects and the addons will conflict with each other!
+
 If you already use **Profit Trailer Feeder** and want **PT Magic** act as a information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26)
 
 ## On which exchanges does it work?
