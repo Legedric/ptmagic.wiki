@@ -11,6 +11,6 @@ The **PT Magic** window should show messages like that if its finished:
 
 ### FATAL - Error loading configuration!
 
-If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor/appsettings.json", make sure you use DOUBLE backslashes in the path. Otherwise you get teh follwing error:
+If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor/appsettings.json", make sure you use DOUBLE backslashes in the path. Otherwise you get the follwing error:
 
 `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
