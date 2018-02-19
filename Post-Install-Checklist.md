@@ -11,6 +11,10 @@ For the monitor to work you need to set this path in the **appsettings.json** in
 
 ![](https://i.imgur.com/0HTPOMA.png)
 
+**Important:** Please check that you used _**DOUBLE**_ backslashes in the Path, not SINGLE backslashes. Otherwise you get the follwing error:
+
+`FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
+
 ### Exchange is correct
 Make sure you set the right exchange in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
 
