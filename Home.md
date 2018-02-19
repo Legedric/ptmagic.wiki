@@ -23,6 +23,10 @@ If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an 
 PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
 
 ## How do I set it up?
+Please followthe guide for your operating system. 
+
+https://discordapp.com/channels/410746797649035266/414927200161366029
+
 ### Windows Setup (Recommended)
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 
