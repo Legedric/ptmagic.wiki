@@ -1,2 +1,6 @@
-### I have more than one **Profit Trailer** bot, can I run multiple instances of **PT Magic**, too?
-[Yes, you can!](https://github.com/Legedric/ptmagic/issues/27)
+### Multiple instances of PT Magic
+If you have more than one **Profit Trailer** bot, you also can install and start multiple instances of **PT Magic**.
+[See this post.](https://github.com/Legedric/ptmagic/issues/27)
+
+### Use PT Magic monitor for Profit Trailer Feeder
+If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).
