@@ -20,3 +20,4 @@
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
 - [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
 - [Sales Analyzer](https://github.com/Legedric/ptmagic/wiki/Sales-Analyzer)
+- [FAQ and Tips](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
