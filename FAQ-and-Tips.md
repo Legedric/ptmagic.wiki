@@ -7,3 +7,6 @@ If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an 
 
 ### Start PT Magic with pm2
 [See this post.](https://github.com/Legedric/ptmagic/issues/41)
+
+### Nginx Reverse Proxy Instructions with SSL/Basic Authentication
+[See this post.](https://github.com/Legedric/ptmagic/issues/52)
