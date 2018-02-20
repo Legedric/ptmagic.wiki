@@ -10,3 +10,6 @@ If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an 
 
 ### Nginx Reverse Proxy Instructions with SSL/Basic Authentication
 [See this post.](https://github.com/Legedric/ptmagic/issues/52)
+
+### Caddy Reverse Proxy Instructions with SSL/Basic Authentication
+[See this post.](https://github.com/Legedric/ptmagic/issues/69)
