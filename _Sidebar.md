@@ -4,11 +4,11 @@
 - [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 - [MacOS](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
+- [FAQ / Tips / Additional Guides](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
 
 ### Troubleshooting
 - [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist)
 - [Common Errors](https://github.com/Legedric/ptmagic/wiki/Common-Errors)
-- [FAQ / Tips / Additional Guides](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
 
 ### Settings
 - [settings.general](https://github.com/Legedric/ptmagic/wiki/settings.general)
