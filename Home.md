@@ -51,4 +51,4 @@ To support our project PT Magic, just start your **PT Magic monitor** and naviga
 Of course we are **very happy for any donation** we receive to support this project and to keep us motivated to develop new features to make your and our own experience of using Profit Trailer even better.
 
 ## Do you offer support?
-If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues). Right now we do not plan to offer support via any other channel (like Discord etc.). There is a community driven [Discord channel](https://discordapp.com/channels/410746797649035266/414927200161366029) now where you might get answers.
+If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues). Right now we do not plan to offer support via any other channel (like Discord etc.). But there is a community driven [Discord channel](https://discordapp.com/channels/410746797649035266/414927200161366029) now where you might get answers.
