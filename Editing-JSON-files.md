@@ -22,3 +22,5 @@ For windows a good editor is [Notepad++](https://notepad-plus-plus.org/).
 This is how the file looks if you collapse most of the block:
 
 ![](https://i.imgur.com/WwfG4il.png)
+
+All settings ("EndOfTheWorld", "TankingDown" etc) are on one screen due to the collapsed view and you can now open let's say the "Triggers" part to tune the trigger values one by one without a lot of scrolling.
