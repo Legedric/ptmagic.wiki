@@ -1,3 +1,6 @@
-All settings for **PT Magic** are stored in files using the **JSON** format. These files are plain text files so you can edit them with any text editor. However there are some things you have to know about the notation of the text. The following image shows an example taken from the "settings.analayzer.json" file where you configure your market trends and triggers for the market analyzer.
+All settings for **PT Magic** are stored in files using the **JSON** format. These files are plain text files so you can edit them with any text editor. However there are some things you have to know about the notation of the text. The following image shows an example taken from the "settings.analayzer.json" file where you configure your market trends and triggers for the market analyzer. The original file contains more data, the example has been shortened for the sake of this tutorial.
 
 ![](https://i.imgur.com/nuniID9.png)
+
+### Lists and blocks
+As you can see there are several sections of lines building a property block. There are 2 blocks from (line 8-21) for market trends. Line 7 has the label "MarketTrends" in it and the list of the following market trend blocks is surrounded by 2 brackets "[" and "]". So this type of brackets mark the beginning and the end of a list. It is important that each opening bracket (line 7) has to have a matching closing bracket (line 22). Another list starts at line 24 ("GlobalSettings") but its closing bracket is outside of this example image.
