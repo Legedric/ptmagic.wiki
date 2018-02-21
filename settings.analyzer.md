@@ -1,4 +1,4 @@
-This is a description of the analyzer settings of the Profit Trailer Magic application.
+This is a description of the analyzer settings of the Profit Trailer Magic application. A guide for editing JSON files can be found [here](https://github.com/Legedric/ptmagic/wiki/Editing-JSON-files).
 
 # MarketAnalyzer
 ### StoreDataMaxHours
