@@ -15,6 +15,6 @@ The property itself has a key and a value. For example the property in line 9 ha
 You may have noticed that some values are surrounded by a quotation mark (") and some are not. If you have to use a quotation mark depends on the type of the value: String of characters use quotation marks, numbers and boolean values (true/false) don't.
 
 ### Editing the files
-It is a good idea to use text editors that have a code folding feature. In the image above you can see a red line at the left with little squares on it. The editor recognizes the indivisual blocks in the list and the matching brackets. So if you click on one of the sqares it will fold the current block. This helps you to have a better overview over the document structure. And if a closing bracket is missing you will notice because the folding will not work.
+It is a good idea to use text editors that have a code folding feature. In the image above you can see a red line at the left with little squares on it. The editor recognizes the individual blocks in the list and the matching brackets. So if you click on one of the sqares it will fold the current block. This helps you to have a better overview over the document structure. And if a closing bracket is missing you will notice because the folding will not work.
 
 For windows a good editor is [Notepad++](https://notepad-plus-plus.org/).
