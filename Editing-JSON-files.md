@@ -8,4 +8,8 @@ As you can see there are several sections of lines building a property block. Th
 Please pay attention to the red arrows in the image. The entries in the list are separated by a comma (line 14). As we have only 2 entries there is only 1 comma in line 14. After the last entry there has to be NO comma because there is no entry after that (arrow in line 21). It is a common mistake to copy and paste blocks and having a comma separator at the last entry of a list, so be careful with that.
 
 ### Properties
-Within each block we also have a list, a list of properties. These lists are surrounded by another type of brackets: a starting "{" at line 8 and a closing "}" at line 14 for the very first porperty list. 
+Within each block we also have a list, a list of properties. These lists are surrounded by another type of brackets: a starting "{" at line 8 and a closing "}" at line 14 for the very first porperty list. You can see that the entries in this property list are separated by a comma as well. For the first list (line 9-13) there is a comma at the end of each line after the property. But after the last property there is no comma (line 13).
+
+The property itself has a key and a value. For example the property in line 9 has the key "Name" and the value "Exchange1h". Key and value are always separated by a colon ":".
+
+You may have noticed that some values are surrounded by a quotation mark (") and some are not. If you have to use a quotation mark depends on the type of the value: String of characters use quotation marks, numbers and boolean values (true/false) don't.
