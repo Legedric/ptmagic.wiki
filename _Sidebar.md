@@ -17,6 +17,7 @@
 
 ### Guides
 - [Updating PT Magic](https://github.com/Legedric/ptmagic/wiki/Updating-PT-Magic)
+- [Editing JSON files](https://github.com/Legedric/ptmagic/wiki/Editing-JSON-files)
 - [Writing Properties](https://github.com/Legedric/ptmagic/wiki/Writing-Properties)
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
 - [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
