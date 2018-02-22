@@ -8,7 +8,7 @@ Whenever we release a new version of PT Magic, please follow these steps to upda
 
 3. **Stop** PT Magic an the Monitor by simply closing the appropriate command line windows
 
-4. **Important** Do not delete the files or folders before copying the update files in the next step. Otherwise your settings are lost and you have to replace them with default ones or create some new.
+4. **Important** Do not delete the files or folders in your **PT Magic** installation before copying the update files in the next step. Otherwise your settings are lost and you have to replace them with default ones or create some new.
 
 5. **Copy** all files (including the folder "Monitor") located in "PT Magic" into your PT Magic directoy and select "Yes" if you are asked to overwrite existing files. 
 
