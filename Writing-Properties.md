@@ -33,8 +33,18 @@ You can set a Profit Trailer property to a an offset of the current value BY a f
 **Example:**  
 `"ALL_buy_value_OFFSET": -0.1`  
 
+- The current setting for ALL_buy_value is 1
+- You use "ALL_buy_value_OFFSET": -0.1
+- The new setting for ALL_buy_value will be 0.9
+=> So the original value got offset by a fixed value
+
 # Offset by percent
 You can set a Profit Trailer property to a an offset of the current value BY a percentual value of the old value.
 
 **Example:**  
-`"ALL_buy_value_OFFSETPERCENT": -30`  
+`"ALL_buy_value_OFFSETPERCENT": -20`  
+
+- The current setting for ALL_buy_value is -1
+- You use "ALL_buy_value_OFFSETPERCENT": -20
+- The new setting for ALL_buy_value will be -1.2
+=> So the original value got offset by -20%
