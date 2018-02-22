@@ -20,7 +20,7 @@ See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26) and [this](https://github.com/Legedric/ptmagic/issues/22). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).
 
 ## On which exchanges does it work?
-PT Magic is currently working on **Bittrex** and **Binance**. We plan to add Poloniex soon.
+PT Magic is currently working on **Bittrex**, **Binance** and Poloniex.
 
 ## How do I set it up?
 Please follow the guide for your operating system. 
