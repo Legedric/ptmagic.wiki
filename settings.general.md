@@ -39,6 +39,12 @@ Number of minutes to wait before switchting a setting back again. If a price tre
 `Expected values: Integer`
 
 # Monitor
+### IsPasswordProtected
+Defines if you monitor website will be protected by a password or not.
+
+`Default: true`  
+`Expected values: true, false`
+
 ### Port
 The port to run your monitor on.
 
@@ -62,6 +68,12 @@ The platform to which the pair name will link if you click on it.
 
 `Default: TradingView`  
 `Expected values: TradingView, Exchange`
+
+### MaxTopMarkets
+The amount of top markets being show in your Sales Analyzer
+
+`Default: 20`  
+`Expected values: Integer`
 
 # Backup
 ### IsEnabled
