@@ -20,7 +20,7 @@ See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only you can run it in Testmode. See [this](https://github.com/Legedric/ptmagic/issues/26) and [this](https://github.com/Legedric/ptmagic/issues/22). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).
 
 ## On which exchanges does it work?
-PT Magic is currently working on **Bittrex**, **Binance** and Poloniex.
+PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
 
 ## How do I set it up?
 Please follow the guide for your operating system. 
@@ -31,7 +31,7 @@ Please follow the guide for your operating system.
 ### Linux Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 
-### MacOS Setuo
+### MacOS Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
 
 ## Is it really free? Why?
@@ -39,6 +39,12 @@ Please follow the guide for your operating system.
 Software development is our passion and we are having more than 20 years of experience in that field of work (we do that actually for a living). After spending valuable BTC already for the Profit Trailer license, we did not want to spend any extra money on other addons. So after we put some thought into this, we just decided to develop something on our own for ourselves.  
   
 _PT Magic_ is a project we are working on in our spare time only and after we finished version 1.0 after just 2 weeks of (spare) time we decided to make it available to the public.
+
+## Why not Open Source?
+Let's separate that question into two parts:  
+  
+**Do we want to share this project for free?**: Yes!  
+**Do we want to share our entire work for free?**: No!
 
 ## That's awesome! How can I support this project?
 To support our project PT Magic, just start your **PT Magic monitor** and navigate to **"Donate"** in the main menu. Or use these addresses directly:
