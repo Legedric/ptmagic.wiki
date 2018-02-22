@@ -17,8 +17,8 @@ If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor
 
 ### Debian/Unix - Segfault error
 
-Solution (thanks to @Arararararagi):
-`sudo apt remove libssl1.0.0/now`
-`sudo apt-get update`
-`sudo apt-get upgrade`
-`sudo apt-get install libssl1.0.2`
+Solution (thanks to @Arararararagi):  
+`sudo apt remove libssl1.0.0/now`  
+`sudo apt-get update`  
+`sudo apt-get upgrade`  
+`sudo apt-get install libssl1.0.2`  
