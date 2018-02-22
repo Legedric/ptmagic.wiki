@@ -1,3 +1,6 @@
+### PT Magic or Monitor refuses to start (without errors)
+If you right click the CMD file and choose properties, then you should see something like “this has been downloaded from another computer and is blocked. Please unblock ...” Click the unblock box and apply.
+
 ### Error when starting monitor
 After you have finished the installation of **PT Magic**, started the application, then the monitor application (webserver) and browse to http://localhost:5000 the brwoser shows this error message:
 
