@@ -13,3 +13,6 @@ If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an 
 
 ### Caddy Reverse Proxy Instructions with SSL/Basic Authentication
 [See this post.](https://github.com/Legedric/ptmagic/issues/69)
+
+### OMG I forgot my password! Will I ever see the PT Magic Monitor again? :(
+Relax! Just delete the file "settings.secure.json" in yout **PTMagic** folder. You will be asked to create a new password as soon as you call the monitor website again.
