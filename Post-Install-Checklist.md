@@ -1,6 +1,6 @@
 This checklist will help you to verify your installation and to find a solution for common setup issues. Please double check every topic on this list.
 
-If you do net find a solution for your problem feel free to raise an issue in our issue tracker. There is also a [Discord channel](https://discordapp.com/channels/410746797649035266/414927200161366029) now where you might get answers.
+If you do net find a solution for your problem feel free to raise an issue in our issue tracker. There is also a [Discord channel](https://discordapp.com/invite/NgS52wj) now where you might get answers.
 
 ### Profit Trailer path is correct
 Make sure the path in your **settings.general.json** points to the folder where **Profit Trailer** is installed ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
