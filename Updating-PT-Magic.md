@@ -12,7 +12,7 @@ Whenever we release a new version of PT Magic, please follow these steps to upda
 
 5. **Copy** all files (including the folder "Monitor") located in "PT Magic" into your PT Magic directoy and select "Yes" if you are asked to overwrite existing files. 
 
-   **ATTENTION** To make that clear, simply copy the files from your newly downloaded and unpacked release to your already existing PT Magic folder!
+   **ATTENTION** To make that clear, simply copy the files located in PT Magic of your newly downloaded and unpacked release to your already existing PT Magic folder!
 
 6. **Run** "Start PTMagic.cmd" to start the bot
 
