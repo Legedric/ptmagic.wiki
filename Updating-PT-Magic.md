@@ -5,6 +5,7 @@ Whenever we release a new version of PT Magic, please follow these steps to upda
 **Updates of PT Magic do not require any settings changes!**  
 Otherwise it will be highlighted in the release notes.
 
+**Update Instructions:**
 1. **Download** latest release (ZIP) of PT Magic:
 
    https://github.com/Legedric/ptmagic/releases  
