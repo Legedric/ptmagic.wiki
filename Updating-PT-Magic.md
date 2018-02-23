@@ -1,5 +1,8 @@
 Whenever we release a new version of PT Magic, please follow these steps to update the addon.
 
+**Important** Do not delete the files or folders in your already existing **PT Magic** installation before copying the update files in the steps listed below. Otherwise your settings are lost and you have to replace them with default ones or create some new.
+**Updates of PT Magic do not require any settings changes!** Otherwise it will be highlighted in the release notes.
+
 1. **Download** latest release (ZIP) of PT Magic:
 
    https://github.com/Legedric/ptmagic/releases  
@@ -7,8 +10,6 @@ Whenever we release a new version of PT Magic, please follow these steps to upda
 2. **Unpack** the ZIP file to a temporary location
 
 3. **Stop** PT Magic an the Monitor by simply closing the appropriate command line windows
-
-4. **Important** Do not delete the files or folders in your **PT Magic** installation before copying the update files in the next step. Otherwise your settings are lost and you have to replace them with default ones or create some new.
 
 5. **Copy** all files (including the folder "Monitor") located in "PT Magic" into your PT Magic directoy and select "Yes" if you are asked to overwrite existing files. 
 
