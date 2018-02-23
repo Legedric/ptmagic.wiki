@@ -12,13 +12,13 @@ Otherwise it will be highlighted in the release notes.
 
 2. **Unpack** the ZIP file to a temporary location
 
-3. **Stop** PT Magic an the Monitor by simply closing the appropriate command line windows
+3. **Stop** _PT Magic_ and the _PT Magic Monitor_ by simply closing the appropriate command line windows
 
-4. **Navigate** to the folder PT Magic inside your newly unpackend folder "PTMagic.x.y.z"
+4. **Navigate** to the folder _PT Magic_ inside your newly unpackend folder _PTMagic.x.y.z_
 
-5. **Copy** all files (including the folder "Monitor") from this folder into your old and already existing PT Magic directoy and select "Yes" if you are asked to overwrite existing files. 
+5. **Copy** all files (including the folder _Monitor_) from this folder into your old and already existing _PT Magic_ directoy and select "Yes" if you are asked to overwrite existing files. 
 
-   **ATTENTION** To make that clear, simply copy the files located in PT Magic of your newly downloaded and unpacked release to your already existing PT Magic folder!
+   **ATTENTION** To make that clear, simply copy the files located in _PT Magic_ of your newly downloaded and unpacked release to your already existing _PT Magic_ folder!
 
 6. **Run** "Start PTMagic.cmd" to start the bot
 
