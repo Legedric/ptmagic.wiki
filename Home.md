@@ -43,8 +43,8 @@ _PT Magic_ is a project we are working on in our spare time only and after we fi
 ## Why not Open Source?
 Let's separate that question into two parts:  
   
-**Do we want to share this project for free?**: Yes!  
-**Do we want to share our entire work for free?**: No!
+**Do we want to share this project with everyone for free and to profit from?**: Yes!  
+**Do we want to share our entire work with everyone for free and to profit from?**: No!
 
 ## That's awesome! How can I support this project?
 To support our project PT Magic, just start your **PT Magic monitor** and navigate to **"Donate"** in the main menu. Or use these addresses directly:
