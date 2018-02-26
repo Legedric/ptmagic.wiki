@@ -58,3 +58,4 @@ Of course we are **very happy for any donation** we receive to support this proj
 
 ## Do you offer support?
 If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues) or visit the official PT magic [Discord channel](https://discordapp.com/invite/NgS52wj).
+There is also a Spanish Telegram cummunity for PT Magic which you may find here https://t.me/PTMagic
