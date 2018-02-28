@@ -43,6 +43,12 @@ Number of minutes to build a trend (1440 = 24h, 720 = 12h, 60 = 1h)
 
 `Expected values: Integer`
 
+#### DisplayGraph
+Displays or hides the graph for this trend on the dashboard of your PT Magic monitor. Especially for users that are using many trends this may be useful to hide some graphs to make the diagram look less like a big mess.
+
+`Default: true`  
+`Expected values: true, false`
+
 #### TrendCurrency
 Trend Currency to build the trend against. If set to "Fiat", the trend will take the USD value of your main currency into account to build the trend.
 
