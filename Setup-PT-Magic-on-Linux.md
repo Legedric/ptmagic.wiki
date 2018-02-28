@@ -8,7 +8,7 @@
 To run PTMagic on a Linux server you have to install .NET Core and a webserver. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
 ### Download and setup ASP.NET Core
-Click this [link](https://www.microsoft.com/net/learn/get-started/linuxubuntu) to find instructions to download and setup .NET Core on your Linux distribution (exampe is Ubuntu Linux). You only need to execute the first 2 topics:
+Click this [link](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) to find instructions to download and setup .NET Core on your Linux distribution (exampe is Ubuntu Linux). You only need to execute the first 2 topics:
 
 1. Add the dotnet product feed
 2. Install .NET SDK
