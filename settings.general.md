@@ -57,6 +57,12 @@ The interval for the monitor market trend graph to draw points.
 `Default: 60`  
 `Expected values: Integer`
 
+### GraphMaxTimeframeHours
+This will enable you to define the timeframe that your graph for market trends covers.
+
+`Default: 24`  
+`Expected values: Integer`
+
 ### RefreshSeconds
 The refresh interval of your monitor main page.
 
