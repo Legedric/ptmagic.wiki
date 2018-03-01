@@ -64,3 +64,11 @@ _Example_
 7. Your DCA 3 buy of 4 (8 units total => units doubled) BTC-ETH wil happen at a price of ~95.19 (-3% below your avg. buy price and ~4.81% below the original value of 100)
 and so on
 ```
+
+So Approx. Total Drop is the estimated total drop needed for a coin to reach that DCA level. So as you can see in the screenshot above, this setup will use 4 quite aggressive DCA levels that only cover a total drop of about -7% for any coin. The last DCA level with its trigger sitting at -15% will then make that overall DCA strategy cover a total drop of approximately -19.62%, not taking any trailing into consideration.
+
+**Simple Cost / Pair**
+This is the cost of that DCA level per pair being calculated using the simple mode.
+
+**Advanced Cost / Pair**
+This is the cost of that DCA level per pair being calculated using the advanced mode.
