@@ -81,6 +81,12 @@ The platform to which the pair name will link if you click on it.
 `Default: TradingView`  
 `Expected values: TradingView, Exchange`
 
+### DefaultDCAMode
+The default mode of the DCA calculator to be used when you access it using your monitor.
+
+`Default: Simple`  
+`Expected values: Simple, Advanced`
+
 ### MaxTopMarkets
 The amount of top markets being show in your Sales Analyzer
 
