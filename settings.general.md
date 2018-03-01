@@ -45,6 +45,12 @@ Defines if you monitor website will be protected by a password or not.
 `Default: true`  
 `Expected values: true, false`
 
+### OpenBrowserOnStart
+If this is active, a browser window pointing to the monitor will open when the monitor app gets started
+
+`Default: false`  
+`Expected values: true, false`
+
 ### Port
 The port to run your monitor on.
 
