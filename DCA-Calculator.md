@@ -7,7 +7,7 @@ The DCA calculator helps you to find good settings for the Profit Trailer DCA st
 
 If you set the wrong values you probably run into problems. For examle, if your ALL_max_cost (the amount Profit Trailer uses for the first buy of a pair) is too high you may spend your complete BTC when entering higher DCA levels in a bearish market. You will end up with some bags with high percentages.
 
-## How does the DCA calculator work?
+## How does the DCA calculator work? (Simple example)
 
 You experiment with some values by entering them into the fields shown below.
 
@@ -21,5 +21,20 @@ Using 5 DCA levels means that our balance will work for 4 pairs if ALL pairs use
 
 ![](http://profit-trailer-magic.com/wiki/DCA3.PNG)
 
+## DCA calculator modes
+For DCA Profit Trailer uses the [Anderson Double Down method](https://wiki.profittrailer.io/doku.php/anderson_dca) which basically helps you to lower your average buy price to limit the level your bought coin has to climb back up to, to make profit aka get out of this bag.  
 
+The Anderson Anderson Double Down method will in fact **double the amount of units** you already bought of a certain coin at the new (lower) price to build a new (lower) average buy price.  
+Most DCA calculators just double the costs for each DCA level, which is of course very safe in regards to not over extending your balance, but it is quite inaccurate as this is not how DCA works in Profit Trailer.
+
+To help people calculating their DCA capabilities in a more accurate (still not 100% accurate) way, we separated the DCA calculator into two modes. **Please be aware, that both modes do not take any trailing into account!**
+
+### Simple Mode
+In simple mode the DCA calculator will use the most common calculation to simulate your DCAs, which is simply doubling the cost for each DCA level:  
+![](http://www.profit-trailer-magic.com/wiki/DCA_simple.PNG)
+
+This way you can get a rough overview of how many levels of DCA combine with what number of pairs you may be comfortable to use with your balance. If you do not over extend your balance in this mode, you will always be safe with your DCA levels and may even be left with some balance when all your pairs and DCA levels are used to their full potential.
+
+### Advanced Mode
+In advanced mode the calculations of the DCA calculator are much more complex but also more accurate. This mode will not only take your number of pairs, DCA levels and max cost settings but also your buy triggers for your DCA level into account for the calculation.
 
