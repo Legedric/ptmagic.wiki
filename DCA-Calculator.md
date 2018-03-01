@@ -36,5 +36,26 @@ In simple mode the DCA calculator will use the most common calculation to simula
 This way you can get a rough overview of how many levels of DCA combine with what number of pairs you may be comfortable to use with your balance. If you do not over extend your balance in this mode, you will always be safe with your DCA levels and may even be left with some balance when all your pairs and DCA levels are used to their full potential.
 
 ### Advanced Mode
-In advanced mode the calculations of the DCA calculator are much more complex but also more accurate. This mode will not only take your number of pairs, DCA levels and max cost settings but also your buy triggers for your DCA level into account for the calculation.
+In advanced mode the calculations of the DCA calculator are much more complex but also more accurate. This mode will not only take your number of pairs, DCA levels and max cost settings but also your buy triggers for your DCA level into account for the calculation.  
 
+So here is an example where you can see the simple DCA calculation compared to the advanced calculation with some triggers set for 5 DCA levels:
+![](http://www.profit-trailer-magic.com/wiki/DCA_advanced_triggers.PNG)
+
+#### So what is this?
+Ok let's go over the columns:
+
+**DCA Level**
+This is the level of DCA for the calculation starting at 0, which represents your initial buy using your max_cost.
+
+**Trigger %**
+Your buy triggers for the DCA level including your buy_value setting for DCA level 0 (your initial buy).
+
+**Approx. Drop %**
+This is the approximate total drop of your trade coin. So for example if you bought BTC-ETH your first buy (DCA 0) happened at approximately -0.75%. The first DCA trigger will be hit at approximately -1.50% and lead to a new average buy price. From that new average buy price the calculator will calculate the next drop % using the DCA level 2 trigger.
+
+_Example_
+```
+1. The current price for BTC-ETH considering EMAGAIN is at 100
+2. Your initial buy of BTC-ETH wil happen at a price of ~99.25 (at -0.75%)
+2. Your DCA 1 buy of BTC-ETH wil happen at a price of ~98.50 (at -0.75%)
+```
