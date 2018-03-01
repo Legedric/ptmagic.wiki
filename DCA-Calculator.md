@@ -56,6 +56,11 @@ This is the approximate total drop of your trade coin. So for example if you bou
 _Example_
 ```
 1. The current price for BTC-ETH considering EMAGAIN is at 100
-2. Your initial buy of BTC-ETH wil happen at a price of ~99.25 (at -0.75%)
-2. Your DCA 1 buy of BTC-ETH wil happen at a price of ~98.50 (at -0.75%)
+2. Your initial buy of 1 BTC-ETH will happen at a price of ~99.25 (at -0.75%)
+3. Your DCA 1 buy of 1 (2 units total => units doubled) BTC-ETH wil happen at a price of ~98.50 (-0.75% below your first buy price and ~1.5% below the original value of 100)
+4. Your new average buy price will be ~98.87
+5. Your DCA 2 buy of 2 (4 units total => units doubled) BTC-ETH wil happen at a price of ~97.39 (-1.5% below your avg. buy price and ~2.61% below the original value of 100)
+6. Your new average buy price will be ~98.13
+7. Your DCA 3 buy of 4 (8 units total => units doubled) BTC-ETH wil happen at a price of ~95.19 (-3% below your avg. buy price and ~4.81% below the original value of 100)
+and so on
 ```
