@@ -116,6 +116,11 @@ Reference to the market trend specified above.
 
 `Expected values: Existing market trend name`
 
+##### AgeDaysLowerThan
+Age of a coin in days since it got added to the exchange. The age has to be lower than the amount of days specified in this trigger to be matched.
+
+`Expected values: Integer (max 100)`
+
 ##### MarketTrendRelation
 The relation of the single market trend. Relative = Single market trend compared relative to the market trend / Absolute = Single market trend viewn on its own
 
