@@ -55,6 +55,12 @@ Trend Currency to build the trend against. If set to "Fiat", the trend will take
 `Default: Market`  
 `Expected values: Market, Fiat`
 
+#### IgnoredMarkets
+Comma separated list of markets you want to be ignored in this market trend.
+
+`Default: Empty`  
+`Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
+
 ## GlobalSettings
 Global settings for Profit Trailer properties.
 
