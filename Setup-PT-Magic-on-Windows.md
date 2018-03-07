@@ -3,11 +3,11 @@
 1. **Backup** your Profit Trailer directory  
    _Info:_ This is just a safety step in case anything goes wrong you do not loose any data.
 
-2. **Download** "Windows Server Hosting (.exe)" here:
+2. **Download** "Download ASP.NET Core Runtime 2.0.5" here:
 
-   https://www.microsoft.com/net/download/windows  
+   https://www.microsoft.com/net/download/Windows/run  
 
-   ![](https://i.imgur.com/U7veyil.png)
+   ![](https://i.imgur.com/QFAXuku.png)
 
 3. **Start the setup** and follow the instructions  
 
