@@ -18,6 +18,14 @@ If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor
 
 `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
 
+### Missing DLL(s) on older windows versions
+
+If you start seeing something like this:  
+![](https://cdn.discordapp.com/attachments/414927200161366029/420936009581330432/unknown.png)
+
+You may want to update your Universal C Runtime for Windows:  
+https://support.microsoft.com/en-us/help/2999226/update-for-universal-c-runtime-in-windows
+
 ### Debian/Unix - Segfault error
 
 Solution (thanks to @Arararararagi):  
