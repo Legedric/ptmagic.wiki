@@ -27,7 +27,7 @@ The balance you had in your wallet when you started working with Profit Trailer
 `Expected values: Float`
 
 ### TimezoneOffset
-Your timezone offset from GMT
+Your timezone offset from UTC time
 
 `Expected values: Strings in format "+1:00" or "-7:00" etc.`
 
