@@ -31,6 +31,11 @@ Your timezone offset from UTC time
 
 `Expected values: Strings in format "+1:00" or "-7:00" etc.`
 
+### MainFiatCurrency
+Your main fiat currency that will be used in the monitor
+
+`Expected values: Valid currencies from this list:` http://api.fixer.io/latest?base=USD
+
 ### AlwaysLoadDefaultBeforeSwitch
 When this is activated, PT Magic will always reload "Default" settings whenever it switches to another setting. This may be helpful if you are mostly using offset values, to ensure that the offset is taking the default value and not an already adjusted value.
 
