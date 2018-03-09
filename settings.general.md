@@ -93,9 +93,21 @@ The default mode of the DCA calculator to be used when you access it using your 
 `Expected values: Simple, Advanced`
 
 ### MaxTopMarkets
-The amount of top markets being show in your Sales Analyzer
+The amount of top markets being shown in your Sales Analyzer
 
 `Default: 20`  
+`Expected values: Integer`
+
+### MaxDailySummaries
+The amount of "Last Days" being shown in your Sales Analyzer
+
+`Default: 10`  
+`Expected values: Integer`
+
+### MaxMonthlySummaries
+The amount of "Last Months" being shown in your Sales Analyzer
+
+`Default: 10`  
 `Expected values: Integer`
 
 # Backup
