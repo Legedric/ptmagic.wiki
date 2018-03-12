@@ -33,3 +33,20 @@ Solution (thanks to @Arararararagi):
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 `sudo apt-get install libssl1.0.2`  
+
+### High CPU usage on Unix systems
+
+Some users reported high CPU usage on Unix systems and at least for some users the issue was fixed but installing/updating the Curl/libcurl package on their machine like this:
+
+```
+wget https://curl.haxx.se/download/curl-7.50.3.tar.gz
+tar xvf curl-7.50.3.tar.gz
+cd curl-7.50.3/
+./configure
+make`
+sudo make install
+sudo ldconfig
+```
+
+Taken the instructions from here:  
+https://howto-ubuntunew.blogspot.de/2016/09/how-to-install-curl-7503-released-on.html
