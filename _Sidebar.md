@@ -1,6 +1,7 @@
 ### General
 - [About PT Magic](https://github.com/Legedric/ptmagic/wiki/)
 - [How it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
+- [Developer Interview](https://github.com/Legedric/ptmagic/wiki/Developer-Interview)
 
 ### Getting Started
 - [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
