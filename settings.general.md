@@ -115,6 +115,18 @@ The amount of "Last Months" being shown in your Sales Analyzer
 `Default: 10`  
 `Expected values: Integer`
 
+### MaxDashboardBuyEntries
+The amount of possible buy entries being shown in your dashboard
+
+`Default: 10`  
+`Expected values: Integer`
+
+### MaxDashboardBagEntries
+The amount of pairs/dca entries being shown in your dashboard
+
+`Default: 10`  
+`Expected values: Integer`
+
 # Backup
 ### IsEnabled
 Enables a backup procedure for your properties files. Before every switch PT Magic will backup the current properties.
