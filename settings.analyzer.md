@@ -114,6 +114,18 @@ Define if triggers will be connected by AND or OR.
 
 `Expected values: AND, OR`
 
+#### IgnoredMarkets
+Comma separated list of markets you want to be ignored in this single market setting.
+
+`Default: Empty`  
+`Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
+
+#### StopProcessWhenTriggered
+Stops looking for other single market settings when this setting gets triggered for a market.
+
+`Default: false`
+`Expected values: true, false`
+
 #### Triggers
 Your triggers for this setting
 
