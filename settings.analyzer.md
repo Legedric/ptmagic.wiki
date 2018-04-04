@@ -125,6 +125,12 @@ Comma separated list of markets you want to be ignored in this single market set
 `Default: Empty`  
 `Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
 
+#### AllowedMarkets
+Comma separated list of markets you want to be allowed in this single market setting.
+
+`Default: Empty (Empty = All markets are allowed)`  
+`Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
+
 #### StopProcessWhenTriggered
 Stops looking for other single market settings when this setting gets triggered for a market.
 
