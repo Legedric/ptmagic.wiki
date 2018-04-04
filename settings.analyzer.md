@@ -114,6 +114,11 @@ Define if triggers will be connected by AND or OR.
 
 `Expected values: AND, OR`
 
+#### OffTriggerConnection
+Define if off triggers will be connected by AND or OR.
+
+`Expected values: AND, OR`
+
 #### IgnoredMarkets
 Comma separated list of markets you want to be ignored in this single market setting.
 
@@ -154,6 +159,16 @@ Minimum trend change % for this setting to get triggered
 
 `Expected values: Float`
 
+##### Max24hVolume
+Maximum 24h volume for this setting to get triggered
+
+`Expected values: Float`
+
+##### Min24hVolume
+Minimum 24h volume for this setting to get triggered
+
+`Expected values: Float`
+
 #### Off Triggers
 Your off triggers for this setting
 
@@ -182,6 +197,16 @@ Maximum trend change % for this setting to get triggered
 
 ##### MinChange
 Minimum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+##### Max24hVolume
+Maximum 24h volume for this setting to get triggered
+
+`Expected values: Float`
+
+##### Min24hVolume
+Minimum 24h volume for this setting to get triggered
 
 `Expected values: Float`
 
