@@ -154,6 +154,37 @@ Minimum trend change % for this setting to get triggered
 
 `Expected values: Float`
 
+#### Off Triggers
+Your off triggers for this setting
+
+##### MarketTrendName
+Reference to the market trend specified above.
+
+`Expected values: Existing market trend name`
+
+##### HoursSinceTriggered
+Hours since the setting was last triggered/refreshed.
+
+`Expected values: Integer`
+
+##### MarketTrendRelation
+The relation of the single market trend.  
+Relative = Single market trend compared relative to the market trend  
+RelativeTrigger = Single market trend compared relative to price when the trigger was matched  
+Absolute = Single market trend viewn on its own
+
+`Expected values: Relative, RelativeTrigger, Absolute`
+
+##### MaxChange
+Maximum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
+##### MinChange
+Minimum trend change % for this setting to get triggered
+
+`Expected values: Float`
+
 #### PairsProperties
 Properties for PAIRS.PROPERTIES
 
