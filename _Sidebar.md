@@ -24,6 +24,7 @@
 - [Writing Properties](https://github.com/Legedric/ptmagic/wiki/Writing-Properties)
 - [MinChange & MaxChange](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)
 - [Single Market Settings](https://github.com/Legedric/ptmagic/wiki/Single-Market-Settings)
+- [Off Triggers (SMS Only)](https://github.com/Legedric/ptmagic/wiki/Off-Triggers-(SMS-only))
 - [DCA Calculator](https://github.com/Legedric/ptmagic/wiki/DCA-Calculator)
 - [Sales Analyzer](https://github.com/Legedric/ptmagic/wiki/Sales-Analyzer)
 - [Reset Exchange Data](https://github.com/Legedric/ptmagic/wiki/Reset-PT-Magic-Exchange-Data)
