@@ -61,6 +61,18 @@ Comma separated list of markets you want to be ignored in this market trend.
 `Default: Empty`  
 `Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
 
+#### AllowedMarkets
+Comma separated list of markets you want to be allowed in this market trend.
+
+`Default: Empty (Empty = All markets are allowed)`  
+`Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
+
+#### DisplayOnMarketAnalyzerList
+This enables the users to hide certain market trends from the long market list on market analyzer to get a better overview while scrolling down that list
+
+`Default: true`  
+`Expected values: true, false`
+
 ## GlobalSettings
 Global settings for Profit Trailer properties.
 
