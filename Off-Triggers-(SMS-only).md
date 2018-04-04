@@ -2,7 +2,7 @@ To be able to better suit your settings for a fast reacting market and especiall
 
 These Off Triggers work in a similar way as you already know it from PT Magic's triggers, just to turn off a single market setting based on market conditions.
 
-**Example 1:**
+**Example 1:**  
 ![image](https://user-images.githubusercontent.com/8308141/38307561-5ffdee28-3814-11e8-8d56-0bd9902fa535.png)
 In this example, the SMS Freefall Block will get triggered when the coin falls to a trend below -5% within one hour. Usually this setting would get removed from your PT properties as soon as the trigger is no longer matched, so for example when the trend for 1 hour is at -4.9%.
 
@@ -12,7 +12,7 @@ In the example shwn above, the setting will ONLY get removed from your propertie
 
 Furthermore you can specify for your Single Market Settings if you want to refresh the triggered values or not when the setting gets triggered over and over again to make sure it catches the last time it got activated.
 
-**Example 2:**
+**Example 2:**  
 ![image](https://user-images.githubusercontent.com/8308141/38324647-35ec2e74-3841-11e8-84c7-ab1ae981ee21.png)
 This example demonstrates how it would work on the SMS for PumpNDumpProtection.
 
