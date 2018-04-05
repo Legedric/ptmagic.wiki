@@ -8,7 +8,7 @@ In this example, the SMS Freefall Block will get triggered when the coin falls t
 
 But sometimes you want to keep this setting active for a longer period of time or until the trend truly recovers and that's where the new Off Triggers come into play.  
 
-In the example shwn above, the setting will ONLY get removed from your properties if the trend has a minimum 3% upwards trend since the trigger got matched (so basically recovered by 3%) OR the setting was active for more than 24%, assuming the coin settled at the new price already.
+In the example shwn above, the setting will ONLY get removed from your properties if the trend has a minimum 3% upwards trend since the trigger got matched (so basically recovered by 3%) OR the setting was active for more than 24h, assuming the coin settled at the new price already.
 
 Furthermore you can specify for your Single Market Settings if you want to refresh the triggered values or not when the setting gets triggered over and over again to make sure it catches the last time it got activated.
 
