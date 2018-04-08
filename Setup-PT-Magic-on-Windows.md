@@ -17,7 +17,8 @@
 
 5. **Unpack** the ZIP file to a location you want to use for PT Magic  
 
-6. **Copy** all files and the folder "Monitor" located in "_default settings" to "PTMagic"  
+6. **Copy** all files and the folder "Monitor" located in "_default settings (YOUR TRADING CURRENCY)" to "PTMagic"  
+_Hint:_ Only copy the files that are meant for your trading currency! Not both folders!
 
 7. **Copy** your PAIRS.PROPERTIES, DCA.PROPERTIES and INDICATORS.PROPERTIES from your Profit Trailer "trading" directory to "_presets/Default/" in "PTMagic"  
    _Hint:_ This will take your personal Profit Trailer settings as default settings for PT Magic.
