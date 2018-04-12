@@ -1,4 +1,4 @@
-The Youtube user [PPC Mode](https://www.youtube.com/channel/UC6DuyxNTs79lhZsUoMmYCiQ) sent us these questions about 10 days ago and we were happy to answer all the questions and agreed to publish them here on our wiki.
+The Youtube user [PPC Mode](https://www.youtube.com/channel/UC6DuyxNTs79lhZsUoMmYCiQ) sent us these questions and we were happy to answer all the questions and agreed to publish them here on our wiki.
 
 ### Q: How can you best describe to someone who may not know, the purpose of PT Magic and who it’s for?  
 A: The purpose of PT Magic is to provide an addon for Profit Trailer that enables a user to configure adjustments to your Profit Trailer bot trading settings based on different market conditions.  
