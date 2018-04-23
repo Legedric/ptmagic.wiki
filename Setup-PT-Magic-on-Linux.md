@@ -25,7 +25,7 @@ This installs a lot of packages for offline usage that is needed by ASP.NET Core
 To access the PTMagic monitor website (running on port 5000) you need to install and configure the Apache webserver on your machine and setup a reverse proxy for port 80. An example walk through can be found [here](https://blog.todotnet.com/2017/07/publishing-and-running-your-asp-net-core-project-on-linux/).
 
 ### Configure PT Magic
-After installing .NET Core proceed with step 4 of the [windows guide](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
+After installing .NET Core proceed with the [setup guide](https://github.com/Legedric/ptmagic/wiki/Setup-Guide) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
 
 > dotnet PTMagic.dll
 
