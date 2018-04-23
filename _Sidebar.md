@@ -21,6 +21,7 @@
 
 ### Guides
 - [Updating PT Magic](https://github.com/Legedric/ptmagic/wiki/Updating-PT-Magic)
+- [Migrate to PT 2.0](https://github.com/Legedric/ptmagic/wiki/Migrate-PTM-for-PT-2.0)
 - [Editing JSON files](https://github.com/Legedric/ptmagic/wiki/Editing-JSON-files)
 - [Writing Properties](https://github.com/Legedric/ptmagic/wiki/Writing-Properties)
 - [MinChange & MaxChange](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)
