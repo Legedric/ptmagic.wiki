@@ -25,4 +25,4 @@ Your Profit Trailer default setting name
 `Default: default` 
 
 The block should finally look something like this:
-https://i.imgur.com/63bz4pH.png
+![](https://i.imgur.com/63bz4pH.png)
