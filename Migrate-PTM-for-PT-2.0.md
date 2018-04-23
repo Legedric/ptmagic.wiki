@@ -26,3 +26,10 @@ Your Profit Trailer default setting name
 
 The block should finally look something like this:
 ![](https://i.imgur.com/63bz4pH.png)
+
+## Adjust your Analyzer Settings
+After you prepared the general settings for PTM to work with Profit Trailer 2.0, you need to go to your _settings.analyzer.json_ and adjust your settings.
+
+In particular you need to go over every of your PAIRS, DCA and INDICATORS properties that you specified for your global and single market settings.
+
+Please [read through the "what has changed" guide](https://wiki.profittrailer.com/doku.php?id=changes#version_2) on the official Profit Trailer wiki to make yourself familiar with the new setting variables and their naming changes.
