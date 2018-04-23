@@ -23,3 +23,6 @@ Your Profit Trailer default setting name
 (needed to change your settings for PT 2.0 and above)
 
 `Default: default` 
+
+The block should finally look something like this:
+https://i.imgur.com/63bz4pH.png
