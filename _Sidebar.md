@@ -7,6 +7,7 @@
 - [Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 - [MacOS](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
+- [Setup Guide](https://github.com/Legedric/ptmagic/wiki/Setup-Guide)
 - [FAQ / Tips / Additional Guides](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips)
 
 ### Troubleshooting
