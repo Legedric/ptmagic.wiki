@@ -13,8 +13,31 @@ Enables the test mode of PT Magic. When TestMode is enabled, no Profit Trailer f
 `Default: true`  
 `Expected values: true, false`
 
+### ProfitTrailerMajorVersion
+Major version of your Profit Trailer bot
+(If you are using 1.2.x the major version is "1", if you are using 2.x the major version is "2" and so on)
+
+`Default: 1`  
+`Expected values: 1, 2, 3 etc.`
+
 ### ProfitTrailerPath
 Absolute filepath to the Profit Trailer root directory.
+
+### ProfitTrailerLicense
+Your Profit Trailer license key
+(needed to change your settings for PT 2.0 and above)
+
+### ProfitTrailerMonitorURL
+The URL to your profit trailer monitor
+(needed to change your settings for PT 2.0 and above)
+
+`Default: http://localhost:8080/`  
+
+### ProfitTrailerDefaultSettingName
+Your Profit Trailer default setting name
+(needed to change your settings for PT 2.0 and above)
+
+`Default: default`  
 
 ### Exchange
 The exchange you are running your Profit Trailer on.
