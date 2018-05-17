@@ -15,7 +15,7 @@ _Hint:_ Only copy the files that are meant for your trading currency! Not both f
 
 6. **Profit Trailer 2.x** (skip this if you are using PT 1.x)  
 - Create 3 new (empty) files in the folder "_presets/Default" named PAIRS.properties, DCA.properties and INDICATORS.properties
-- Go to your Profit Trailer monitor
+- Go to your Profit Trailer monitor in your browser
 - Navigate to Config -> PAIRS
 - Copy the entite settings text over to the newly created (empty) PAIRS.properties and save the file
 - Repeat this step for DCA and INDICATORS.properties files
