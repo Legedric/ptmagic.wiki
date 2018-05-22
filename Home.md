@@ -38,16 +38,6 @@ Please follow the guide for your operating system.
 ### MacOS Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
 
-## That's awesome! How can I support this project?
-To support our project PT Magic, just start your **PT Magic monitor** and navigate to **"Donate"** in the main menu. Or use these addresses directly:
-
-* BTC   3DqwGY5WefweUJH1Vu6N1zswjPKAbcHq9V
-* ETH   0x10340475Caadf570a3c29fe6CF0A0a5f69Ace2DB
-* LTC   MLxCR2GBxyFU5gGDYbp8QP3Aa3fjcQsCAX
-* NEO   ARdTEfJNfoQjjkL5dzWtmpNJMbbnGvY28s
-
-Of course we are **very happy for any donation** we receive to support this project and to keep us motivated to develop new features to make your and our own experience of using Profit Trailer even better.
-
 ## Do you offer support?
 If you experience any issues with PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues) or visit the official PT magic [Discord channel](https://discordapp.com/invite/NgS52wj).  
 
