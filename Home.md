@@ -12,7 +12,7 @@ This addon provides the following key features:
 See [how it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 
 ## Why are you doing all this for free?
-There is a [developer interview](https://github.com/Legedric/ptmagic/wiki/Developer-Interview) available here in our wiki that will most likely answer most of your questions.
+Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.
 
 ## What do I need?
 - [Profit Trailer](http://www.profittrailer.com)
