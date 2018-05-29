@@ -95,15 +95,12 @@ Reference to the market trend specified above.
 `Expected values: Existing market trend name`
 
 ##### MaxChange
-Maximum trend change % for this setting to get triggered.
-Example:  _"MaxChange": -1_ will be true for any value _below_ -1.
+Maximum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 
 `Expected values: Float`
 
 ##### MinChange
-Minimum trend change % for this setting to get triggered
-Example:  _"MinChange": -1_ will be true for any value _above_ -1.
-
+Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 `Expected values: Float`
 
 #### PairsProperties
@@ -182,15 +179,12 @@ The relation of the single market trend. Relative = Single market trend compared
 `Expected values: Relative, Absolute`
 
 ##### MaxChange
-Maximum trend change % for this setting to get triggered
-Example:  _"MaxChange": -1_ will be true for any value _below_ -1.
+Maximum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 
 `Expected values: Float`
 
 ##### MinChange
-Minimum trend change % for this setting to get triggered
-Example:  _"MinChange": -1_ will be true for any value _above_ -1.
-
+Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 `Expected values: Float`
 
 ##### Max24hVolume
@@ -225,14 +219,12 @@ Absolute = Single market trend viewn on its own
 `Expected values: Relative, RelativeTrigger, Absolute`
 
 ##### MaxChange
-Maximum trend change % for this setting to get triggered
-Example:  _"MaxChange": -1_ will be true for any value _below_ -1.
+Maximum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 
 `Expected values: Float`
 
 ##### MinChange
-Minimum trend change % for this setting to get triggered
-Example:  _"MinChange": -1_ will be true for any value _above_ -1.
+Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
 
 `Expected values: Float`
 
