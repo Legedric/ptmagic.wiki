@@ -100,7 +100,8 @@ Maximum trend change % for this setting to get triggered (see this [Guide](https
 `Expected values: Float`
 
 ##### MinChange
-Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
+Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange))  
+
 `Expected values: Float`
 
 #### PairsProperties
@@ -185,6 +186,7 @@ Maximum trend change % for this setting to get triggered (see this [Guide](https
 
 ##### MinChange
 Minimum trend change % for this setting to get triggered (see this [Guide](https://github.com/Legedric/ptmagic/wiki/MinChange-&-MaxChange)) 
+
 `Expected values: Float`
 
 ##### Max24hVolume
