@@ -18,6 +18,11 @@ If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor
 
 `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
 
+### Ticker update failed! - PTMagic Monitor failed to update data.
+
+This is often caused by an incorrect *TimezoneOffset* in settings.general.json    
+See:  [settings.general.json](https://github.com/Legedric/ptmagic/wiki/settings.general#timezoneoffset)
+
 ### Missing DLL(s) on older windows versions
 
 If you start seeing something like this:  
