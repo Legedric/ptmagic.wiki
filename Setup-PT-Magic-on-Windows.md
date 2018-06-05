@@ -3,11 +3,9 @@
 1. **Backup** your Profit Trailer directory  
    _Info:_ This is just a safety step in case anything goes wrong you do not loose any data.
 
-2. **Download** ".NET Core Runtime 2.0.5" **and** "ASP.NET Core Runtime 2.0.5" here:
+2. **Download** ".NET Core 2.1 Runtime (v2.1.0)" here:
 
-   https://www.microsoft.com/net/download/Windows/run  
-
-   ![](https://i.imgur.com/RDrJhMB.png)
+   https://www.microsoft.com/net/download/windows  
 
 3. **Start BOTH setups** and follow the instructions   
 
