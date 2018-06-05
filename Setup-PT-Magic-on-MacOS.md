@@ -6,7 +6,7 @@
 To run PTMagic on a Mac you have to install .NET Core and a webserver. 
 
 ### Download and setup ASP.NET Core
-Click this [link](https://www.microsoft.com/net/learn/get-started/macos) to find instructions to download and setup .NET Core on your Mac. You only need to execute the first 1 step.
+Click this [link](https://www.microsoft.com/net/download/macos) to find instructions to download and setup .NET Core 2.1 on your Mac.
 
 ### Configure PT Magic
 After installing .NET Core proceed with the [setup guide](https://github.com/Legedric/ptmagic/wiki/Setup-Guide) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
