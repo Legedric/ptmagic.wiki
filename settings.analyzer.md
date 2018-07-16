@@ -8,7 +8,7 @@ Number of hours to store market data.
 `Expected values: Integer`
 
 ### IntervalMinutes
-Interval in minutes for PTMagic to check market trends and triggers
+Interval in minutes for PTMagic to run the analyzer, to check market trends and triggers
 
 `Default: 5`  
 `Expected values: Integer`
