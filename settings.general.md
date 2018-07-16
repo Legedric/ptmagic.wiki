@@ -66,7 +66,7 @@ When this is activated, PT Magic will always reload "Default" settings whenever 
 `Expected values: true, false`
 
 ### FloodProtectionMinutes
-Number of minutes to wait before switchting a setting back again. If a price trend is just zig-zagging around its trigger, you may want to protect your settings from getting switched back and forth every minute
+Number of minutes to wait before switching the global settings after they have been changed. If a price trend is just zig-zagging around its trigger, you may want to protect your settings from getting switched back and forth every time the analyzer runs. (see [IntervalMinutes](https://github.com/Legedric/ptmagic/wiki/settings.analyzer#intervalminutes))
 
 `Default: 15`  
 `Expected values: Integer`
