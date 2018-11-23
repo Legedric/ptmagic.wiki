@@ -1,10 +1,14 @@
 1. Follow the instructions ofr your operating system ([Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows), [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux), [MacOS](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS))
 
-2. **Download** latest release (ZIP) of PT Magic:
+2. **Download** and extract the latest release (ZIP) of PT Magic:
 
    https://github.com/Legedric/ptmagic/releases  
 
-3. **Unpack** the ZIP file to a location you want to use for PT Magic  
+3.  **Download** and extract the latest **Patch**.  Drop the contents into the folder created in step 2.
+
+   https://github.com/djbadders/ptmagic/releases/tag/2.0.4  
+
+    (There is also a simple work-around for the problem handled by the patch, [discussed here]https://github.com/Legedric/ptmagic/issues/575)
 
 4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUT PT VERSION)/_default settings (YOUR TRADING CURRENCY)" to "PTMagic"  
 _Hint:_ Only copy the files that are meant for your trading currency! Not both folders!
