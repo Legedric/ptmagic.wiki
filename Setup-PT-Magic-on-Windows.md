@@ -10,5 +10,3 @@
 3. **Start BOTH setups** and follow the instructions   
 
 4. Follow the PT Magic [Setup Guide](https://github.com/Legedric/ptmagic/wiki/Setup-Guide)
-
-5. After installing the latest release (2.0.3), update with the [latest patch] (https://github.com/djbadders/ptmagic/releases/tag/2.0.4)
