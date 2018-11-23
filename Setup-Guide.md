@@ -4,7 +4,7 @@
 
    https://github.com/Legedric/ptmagic/releases  
 
-3. **Download** and extract the latest **Patch**.  Drop the contents into the folder created in step 2.  (There is also a simple work-around for the problem handled by the patch, [discussed here](https://github.com/Legedric/ptmagic/issues/575):
+3. **Download** and extract the latest **Patch**.  Drop the contents into the folder created in step 2.  (There is also a simple work-around for the problem handled by the patch, [discussed here](https://github.com/Legedric/ptmagic/issues/575).
 
    https://github.com/djbadders/ptmagic/releases/tag/2.0.4 
 
