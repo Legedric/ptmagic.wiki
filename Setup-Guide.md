@@ -4,11 +4,9 @@
 
    https://github.com/Legedric/ptmagic/releases  
 
-3.  **Download** and extract the latest **Patch**.  Drop the contents into the folder created in step 2.
+3.  **Download** and extract the latest **Patch**.  Drop the contents into the folder created in step 2.  (There is also a simple work-around for the problem handled by the patch, [discussed here]https://github.com/Legedric/ptmagic/issues/575)
 
    https://github.com/djbadders/ptmagic/releases/tag/2.0.4  
-
-    (There is also a simple work-around for the problem handled by the patch, [discussed here]https://github.com/Legedric/ptmagic/issues/575)
 
 4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUT PT VERSION)/_default settings (YOUR TRADING CURRENCY)" to "PTMagic"  
 _Hint:_ Only copy the files that are meant for your trading currency! Not both folders!
