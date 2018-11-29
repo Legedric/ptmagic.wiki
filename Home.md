@@ -41,9 +41,8 @@ Please follow the guide for your operating system.
 ## Do you offer support?
 If you experience any issues or have any suggestions for PT Magic, feel free to [create an issue here on github](https://github.com/Legedric/ptmagic/issues) 
 
-or 
+or visit the official PT magic Discord Channel: [https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
 
-visit the official PT magic Discord Channel: [https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
 
 There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
 
