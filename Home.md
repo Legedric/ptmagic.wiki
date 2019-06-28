@@ -1,4 +1,4 @@
-# This repository has been moved to [a new location!](https://github.com/PTMagicians/PT-Magic)
+# This repository has been moved to [a new location!](https://github.com/PTMagicians/PTMagic/wiki)
 ---
 
 ![moved](https://i.imgur.com/Gvc8rcr.jpg)
